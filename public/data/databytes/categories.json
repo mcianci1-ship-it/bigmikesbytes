@@ -1,112 +1,157 @@
 [
-  {
-    "id": "people-search",
-    "label": "People search & reverse phone",
-    "sensitive": true
-  },
-  {
-    "id": "records-gateways",
-    "label": "Public-records directories",
-    "sensitive": false
-  },
-  {
-    "id": "voter",
-    "label": "Voter records",
-    "sensitive": true
-  },
-  {
-    "id": "courts",
-    "label": "Court records",
-    "sensitive": false
-  },
-  {
-    "id": "business",
-    "label": "Business, nonprofit & power mapping",
-    "sensitive": false
-  },
-  {
-    "id": "licenses",
-    "label": "Licenses & professional registries",
-    "sensitive": false
-  },
-  {
-    "id": "political-donations",
-    "label": "Politics, polling & donations",
-    "sensitive": false
-  },
-  {
-    "id": "vital-records",
-    "label": "Genealogy & vital records",
-    "sensitive": false
-  },
-  {
-    "id": "inmates",
-    "label": "Inmates & offenders",
-    "sensitive": true
-  },
-  {
-    "id": "osint",
-    "label": "Email, username & image search",
-    "sensitive": true
-  },
-  {
-    "id": "toolkits",
-    "label": "Investigator toolkits",
-    "sensitive": false
-  },
-  {
-    "id": "federal-data",
-    "label": "Government open data & FOIA",
-    "sensitive": false
-  },
-  {
-    "id": "property",
-    "label": "Property, land & home values",
-    "sensitive": false
-  },
-  {
-    "id": "telecom",
-    "label": "Cell towers & coverage",
-    "sensitive": false
-  },
-  {
-    "id": "economy",
-    "label": "Economy, jobs & housing markets",
-    "sensitive": false
-  },
-  {
-    "id": "health",
-    "label": "Health & medical data",
-    "sensitive": false
-  },
-  {
-    "id": "safety",
-    "label": "Crime, safety & incidents",
-    "sensitive": false
-  },
-  {
-    "id": "weather-geo",
-    "label": "Weather, climate & places",
-    "sensitive": false
-  },
-  {
-    "id": "global-dev",
-    "label": "Global development & human rights",
-    "sensitive": false
-  },
-  {
-    "id": "entertainment",
-    "label": "Music, film & TV data",
-    "sensitive": false
-  },
-  {
-    "id": "archives",
-    "label": "Archives, libraries & history",
-    "sensitive": false
-  },
-  {
-    "id": "meta-catalogs",
-    "label": "Where to find more data",
-    "sensitive": false
-  }
+ {
+  "id": "people-search",
+  "label": "People search & reverse phone",
+  "sensitive": true
+ },
+ {
+  "id": "records-gateways",
+  "label": "Public-records directories",
+  "sensitive": false
+ },
+ {
+  "id": "voter",
+  "label": "Voter records",
+  "sensitive": true
+ },
+ {
+  "id": "courts",
+  "label": "Court records",
+  "sensitive": false
+ },
+ {
+  "id": "business",
+  "label": "Business, nonprofit & power mapping",
+  "sensitive": false
+ },
+ {
+  "id": "licenses",
+  "label": "Licenses & professional registries",
+  "sensitive": false
+ },
+ {
+  "id": "political-donations",
+  "label": "Politics, polling & donations",
+  "sensitive": false
+ },
+ {
+  "id": "vital-records",
+  "label": "Genealogy & vital records",
+  "sensitive": false
+ },
+ {
+  "id": "inmates",
+  "label": "Inmates & offenders",
+  "sensitive": true
+ },
+ {
+  "id": "osint",
+  "label": "Email, username & image search",
+  "sensitive": true
+ },
+ {
+  "id": "toolkits",
+  "label": "Investigator toolkits",
+  "sensitive": false
+ },
+ {
+  "id": "federal-data",
+  "label": "Government, law & FOIA",
+  "sensitive": false
+ },
+ {
+  "id": "property",
+  "label": "Property, land & home values",
+  "sensitive": false
+ },
+ {
+  "id": "telecom",
+  "label": "Cell towers & coverage",
+  "sensitive": false
+ },
+ {
+  "id": "economy",
+  "label": "Economy, jobs & housing markets",
+  "sensitive": false
+ },
+ {
+  "id": "health",
+  "label": "Health & medical data",
+  "sensitive": false
+ },
+ {
+  "id": "safety",
+  "label": "Crime, safety & incidents",
+  "sensitive": false
+ },
+ {
+  "id": "weather-geo",
+  "label": "Weather, climate & places",
+  "sensitive": false
+ },
+ {
+  "id": "global-dev",
+  "label": "Global development & human rights",
+  "sensitive": false
+ },
+ {
+  "id": "entertainment",
+  "label": "Music, film & TV data",
+  "sensitive": false
+ },
+ {
+  "id": "archives",
+  "label": "Archives, libraries & history",
+  "sensitive": false
+ },
+ {
+  "id": "meta-catalogs",
+  "label": "Where to find more data",
+  "sensitive": false
+ },
+ {
+  "id": "markets",
+  "label": "Markets, rates & company filings",
+  "sensitive": false
+ },
+ {
+  "id": "personal-finance",
+  "label": "Personal finance & big purchases",
+  "sensitive": false
+ },
+ {
+  "id": "congress-money",
+  "label": "Congressional wealth & stock trades",
+  "sensitive": false
+ },
+ {
+  "id": "disasters",
+  "label": "Disasters, conflict & humanitarian",
+  "sensitive": false
+ },
+ {
+  "id": "transport",
+  "label": "Transport & movement",
+  "sensitive": false
+ },
+ {
+  "id": "research",
+  "label": "Research corpora & web-scale data",
+  "sensitive": false
+ },
+ {
+  "id": "reference",
+  "label": "Reference & knowledge",
+  "sensitive": false
+ },
+ {
+  "id": "internet",
+  "label": "Internet infrastructure & security",
+  "sensitive": false
+ },
+ {
+  "id": "novelty",
+  "label": "Novelty & practice datasets",
+  "sensitive": false
+ }
 ]
