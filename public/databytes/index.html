@@ -38,6 +38,10 @@
   .card{background:#fff;border:3px solid #111;padding:18px;display:flex;flex-direction:column;gap:8px}
   .card.avoid{background:#fbeaea}
   .card.use_with_care{background:#fffbe6}
+  .b-unreviewed{background:#fff;border-style:dashed}
+  .fgnote{border-left:5px dashed #111;padding:4px 0 4px 10px;font-size:13.5px;color:#333}
+  .fgnote span{font:700 11px 'Space Mono',monospace;display:block;text-transform:uppercase;color:#111}
+  .more{font:12px 'Space Mono',monospace}
   .top{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
   .badge{font:700 11px 'Space Mono',monospace;text-transform:uppercase;border:2px solid #111;padding:2px 7px}
   .b-recommended{background:#111;color:#fff}
@@ -71,6 +75,7 @@
   <section class="hero">
     <h1 class="disp">databytes. <span class="k">Checked.</span></h1>
     <p>Free data sources, honestly described. Each one gets Big Mike's take, a straight answer on what's really free, and an automatic check that it still works.</p>
+    <p>Hundreds more arrive from the <b>Field Guide</b>, a running list that finds new free sources every weekday. Those show as <b>not yet reviewed</b> until Big Mike gives them a verdict.</p>
     <div class="count" id="count">Loading…</div>
   </section>
 
@@ -78,11 +83,15 @@
     <label class="search"><span class="vh">Search sources</span>
       <input id="q" type="search" placeholder="search: name, use, tag…">
     </label>
+    <label><span class="vh">Door</span><select id="door">
+      <option value="">Every door</option><option value="music">Music</option><option value="finance">Finance</option><option value="civic">Civic &amp; politics</option>
+    </select></label>
     <label><span class="vh">Category</span><select id="cat"><option value="">All categories</option></select></label>
     <div class="chips" role="group" aria-label="Filter by verdict">
       <button class="chip" data-v="recommended" aria-pressed="true">Recommended</button>
       <button class="chip" data-v="use_with_care" aria-pressed="true">Use with care</button>
       <button class="chip" data-v="avoid" aria-pressed="true">Avoid</button>
+      <button class="chip" data-v="unreviewed" aria-pressed="true">Not yet reviewed</button>
     </div>
   </div>
 
@@ -95,13 +104,14 @@
 </div>
 
 <script>
-const VERDICT = {recommended:"Recommended", use_with_care:"Use with care", avoid:"Avoid"};
+const VERDICT = {recommended:"Recommended", use_with_care:"Use with care", avoid:"Avoid", unreviewed:"Not yet reviewed"};
+const API = {yes:"API", partial:"API (limited)"};
 const COST = {free:"Free", free_with_account:"Free with account", freemium:"Freemium", paid:"Paid"};
 const FLAG = {
   not_fcra:"Not FCRA", opt_out_available:"Opt-out available", paywall:"Paywall", paid_upsell_nearby:"Paid upsell nearby",
   affiliate_funnel:"Affiliate funnel", account_required:"Account required", rate_limited:"Daily limits",
   state_use_limits:"State use limits", self_check_only:"Self-check only", privacy_sensitive:"Privacy-sensitive",
-  closing_soon:"Closing soon", shut_down:"Shut down"
+  closing_soon:"Closing soon", shut_down:"Shut down", noncommercial:"Non-commercial only"
 };
 const STATE = {live:"Live", down:"Down", redirected:"Redirected", paywall_suspected:"Paywall suspected", changed:"Changed", unchecked:"Not yet checked"};
 const SENSITIVE_NOTE = "These sites are not consumer reporting agencies. Their results can't legally be used for hiring, renting, credit, or insurance decisions (FCRA). Use them to reconnect, verify, or protect yourself, never to harass anyone.";
@@ -109,12 +119,14 @@ const SENSITIVE_NOTE = "These sites are not consumer reporting agencies. Their r
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const base = "/data/databytes/";
 let SRC = [], CATS = [], STAT = {};
-const on = new Set(["recommended","use_with_care","avoid"]);
+const on = new Set(["recommended","use_with_care","avoid","unreviewed"]);
 
 async function load(){
   const get = async (f, fallback) => { try { const r = await fetch(base + f, {cache:"no-cache"}); return r.ok ? r.json() : fallback; } catch { return fallback; } };
   [SRC, CATS, STAT] = await Promise.all([get("sources.json", []), get("categories.json", []), get("status.json", {})]);
   const sel = document.getElementById("cat");
+  const door = new URLSearchParams(location.search).get("door");
+  if (door) document.getElementById("door").value = door;
   for (const c of CATS) { const o = document.createElement("option"); o.value = c.id; o.textContent = c.label; sel.append(o); }
   render();
 }
@@ -122,27 +134,38 @@ async function load(){
 function card(s){
   const st = STAT[s.id] || {state:"unchecked"};
   const checked = st.checked ? "checked " + st.checked.slice(0,10) : "first check coming soon";
-  const tags = [s.coverage, COST[s.cost] || s.cost].concat(s.access?.api ? ["API"] : []).concat(s.access?.bulk ? ["Bulk download"] : []);
+  const api = API[s.api_level] || (s.access?.api ? "API" : "");
+  const dl = s.files_level === "partial" ? "Downloads (limited)" : (s.files_level === "yes" || (!s.files_level && s.access?.bulk)) ? "Bulk download" : "";
+  const tags = [s.coverage, COST[s.cost] || s.cost, api, dl].filter(Boolean);
+  const reviewed = s.verdict !== "unreviewed";
   return `<article class="card ${esc(s.verdict)}">
     <div class="top"><span class="badge b-${esc(s.verdict)}">${esc(VERDICT[s.verdict] || s.verdict)}</span>
       ${tags.map(t => `<span class="tag">${esc(t)}</span>`).join("")}</div>
     <h3><a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.name)} ↗</a></h3>
     <p>${esc(s.summary)}</p>
-    <p class="gf"><b>Good for:</b> ${esc(s.good_for)}</p>
-    <div class="take"><span>Big Mike's take</span>${esc(s.mikes_take)}</div>
+    ${s.good_for ? `<p class="gf"><b>Good for:</b> ${esc(s.good_for)}</p>` : ""}
+    ${reviewed && s.mikes_take ? `<div class="take"><span>Big Mike's take</span>${esc(s.mikes_take)}</div>`
+      : !reviewed ? ((s.caveats||[]).includes("shut_down")
+        ? `<div class="fgnote"><span>From the Field Guide · no longer available</span>Kept on the list for the record, so you know what happened to it.</div>`
+        : `<div class="fgnote"><span>From the Field Guide · not yet reviewed</span>Listed as free. Big Mike hasn't given it a verdict yet.</div>`) : ""}
+    ${s.access_note ? `<p class="cost"><b>Access:</b> ${esc(s.access_note)}</p>` : ""}
+    ${s.fg_status_note ? `<p class="cost"><b>Status:</b> ${esc(s.fg_status_note)}</p>` : ""}
+    ${s.fg_url ? `<p class="more"><a href="${esc(s.fg_url)}" target="_blank" rel="noopener">API / developer docs ↗</a></p>` : ""}
     ${s.cost_notes ? `<p class="cost"><b>Where free ends:</b> ${esc(s.cost_notes)}</p>` : ""}
     ${s.caveats?.length ? `<div class="flags">${s.caveats.map(c => `<span class="flag">${esc(FLAG[c] || c)}</span>`).join("")}</div>` : ""}
-    <div class="status"><span class="s-${esc(st.state)}">● ${esc(STATE[st.state] || st.state)}</span><span>${esc(checked)}</span></div>
+    <div class="status"><span class="s-${esc(st.state)}">● ${esc(STATE[st.state] || st.state)}</span><span>${s.first_seen ? "found " + esc(s.first_seen) + " · " : ""}${esc(checked)}</span></div>
   </article>`;
 }
 
 function render(){
   const q = document.getElementById("q").value.trim().toLowerCase();
   const cat = document.getElementById("cat").value;
-  const hit = s => on.has(s.verdict) && (!cat || s.category === cat) &&
-    (!q || [s.name, s.summary, s.good_for, s.mikes_take, (s.tags||[]).join(" "), s.coverage].join(" ").toLowerCase().includes(q));
+  const door = document.getElementById("door").value;
+  const hit = s => on.has(s.verdict) && (!cat || s.category === cat) && (!door || (s.sections||[]).includes(door)) &&
+    (!q || [s.name, s.summary, s.good_for, s.mikes_take, s.access_note, (s.tags||[]).join(" "), (s.focus||[]).join(" "), s.coverage].join(" ").toLowerCase().includes(q));
   const shown = SRC.filter(hit);
-  document.getElementById("count").textContent = `${shown.length} of ${SRC.length} sources shown · ${CATS.length} categories`;
+  const rev = SRC.filter(s => s.verdict !== "unreviewed").length;
+  document.getElementById("count").textContent = `${shown.length} of ${SRC.length} sources shown · ${rev} reviewed by Big Mike · ${CATS.length} categories`;
   const html = CATS.map(c => {
     const items = shown.filter(s => s.category === c.id);
     if (!items.length) return "";
@@ -155,6 +178,7 @@ function render(){
 
 document.getElementById("q").addEventListener("input", render);
 document.getElementById("cat").addEventListener("change", render);
+document.getElementById("door").addEventListener("change", render);
 document.querySelectorAll(".chip").forEach(b => b.addEventListener("click", () => {
   const v = b.dataset.v, p = b.getAttribute("aria-pressed") === "true";
   b.setAttribute("aria-pressed", String(!p)); p ? on.delete(v) : on.add(v); render();
