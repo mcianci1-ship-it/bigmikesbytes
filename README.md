@@ -7,16 +7,21 @@ Hub site for: **databytes** (data sources & APIs), **musicbytes** (shows & venue
 ## Layout
 
 ```
-public/        the site Cloudflare Pages serves (static files)
-data/          the source of truth: one JSON file per collection (coming in step 2)
-scripts/       verification + build scripts (coming in step 3)
-.github/       scheduled update workflows (coming in step 4)
+public/                     everything the site serves
+  index.html                hub home page
+  databytes/index.html      databytes listing page
+  data/databytes/           the source of truth (sources, categories, status)
+docs/                       notes for maintainers (data format)
+scripts/                    verification scripts (step 3)
+.github/                    scheduled update workflows (step 4)
+wrangler.jsonc              tells Cloudflare to serve the public/ folder
 ```
 
 ## Hosting
 
-- Cloudflare Pages, connected to this repo; every push to `main` deploys.
-- Build: none for now. Output directory: `public`.
+- Cloudflare Worker `bigmikesbytes-hub`, connected to this repo; every push to `main` deploys.
+- Static files only: `wrangler.jsonc` points Cloudflare at `public/`.
+- Live at https://bigmikesbytes.com
 
 ## Rules
 

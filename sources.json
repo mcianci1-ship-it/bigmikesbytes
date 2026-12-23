@@ -1,0 +1,3069 @@
+[
+  {
+    "id": "truepeoplesearch",
+    "name": "TruePeopleSearch",
+    "url": "https://www.truepeoplesearch.com",
+    "category": "people-search",
+    "tags": [
+      "reverse phone",
+      "address history",
+      "relatives"
+    ],
+    "coverage": "US",
+    "summary": "Name, phone, and address lookup showing current and past phones (landline and cell), addresses, relatives, and emails.",
+    "good_for": "Reconnecting with someone, or checking who's behind an unknown number.",
+    "cost": "free",
+    "cost_notes": "",
+    "access": {
+      "web": true,
+      "api": false,
+      "bulk": false,
+      "account": false
+    },
+    "verdict": "recommended",
+    "mikes_take": "The standout. Full profiles free, no login. Start here.",
+    "caveats": [
+      "not_fcra",
+      "opt_out_available"
+    ],
+    "added": "2026-12-15",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "fastpeoplesearch",
+    "name": "FastPeopleSearch",
+    "url": "https://www.fastpeoplesearch.com",
+    "category": "people-search",
+    "tags": [],
+    "coverage": "US",
+    "summary": "Name, phone, and address search with addresses, phones, and relatives.",
+    "good_for": "A clean second opinion on a TruePeopleSearch result.",
+    "cost": "free",
+    "cost_notes": "Free users get a limited number of searches per day.",
+    "access": {
+      "web": true,
+      "api": false,
+      "bulk": false,
+      "account": false
+    },
+    "verdict": "recommended",
+    "mikes_take": "Clean and paywall-free. Use it to cross-check.",
+    "caveats": [
+      "not_fcra",
+      "opt_out_available",
+      "rate_limited"
+    ],
+    "added": "2026-12-15",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "thatsthem",
+    "name": "ThatsThem",
+    "url": "https://thatsthem.com",
+    "category": "people-search",
+    "tags": [
+      "reverse email",
+      "reverse phone"
+    ],
+    "coverage": "US",
+    "summary": "Reverse lookups by name, phone, address, email, IP address, VIN, or birth date.",
+    "good_for": "Reverse lookups when all you have is an email, IP, or VIN.",
+    "cost": "free",
+    "cost_notes": "",
+    "access": {
+      "web": true,
+      "api": false,
+      "bulk": false,
+      "account": false
+    },
+    "verdict": "recommended",
+    "mikes_take": "Most search types of any free site. Best for reverse lookups.",
+    "caveats": [
+      "not_fcra",
+      "opt_out_available"
+    ],
+    "added": "2026-12-15",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "cyberbackgroundchecks",
+    "name": "CyberBackgroundChecks",
+    "url": "https://www.cyberbackgroundchecks.com",
+    "category": "people-search",
+    "tags": [],
+    "coverage": "US",
+    "summary": "Name, phone, and address search with some of the most complete free contact records.",
+    "good_for": "A strong second source when confirming an address or number.",
+    "cost": "free",
+    "cost_notes": "",
+    "access": {
+      "web": true,
+      "api": false,
+      "bulk": false,
+      "account": false
+    },
+    "verdict": "recommended",
+    "mikes_take": "Among the most complete free records. A good second source.",
+    "caveats": [
+      "not_fcra",
+      "opt_out_available"
+    ],
+    "added": "2026-12-15",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "searchpeoplefree",
+    "name": "SearchPeopleFree",
+    "url": "https://www.searchpeoplefree.com",
+    "category": "people-search",
+    "tags": [],
+    "coverage": "US",
+    "summary": "Name, phone, address, and email search with the standard contact package free.",
+    "good_for": "A third source to settle a disputed detail.",
+    "cost": "free",
+    "cost_notes": "",
+    "access": {
+      "web": true,
+      "api": false,
+      "bulk": false,
+      "account": false
+    },
+    "verdict": "recommended",
+    "mikes_take": "Dependable tiebreaker when two sites disagree.",
+    "caveats": [
+      "not_fcra",
+      "opt_out_available"
+    ],
+    "added": "2026-12-15",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "usphonebook",
+    "name": "USPhonebook",
+    "url": "https://www.usphonebook.com",
+    "category": "people-search",
+    "tags": [
+      "reverse phone",
+      "spam"
+    ],
+    "coverage": "US",
+    "summary": "Phone-first reverse lookup: owner name, line type, address, and a spam flag.",
+    "good_for": "Figuring out who's behind an unknown number.",
+    "cost": "free",
+    "cost_notes": "",
+    "access": {
+      "web": true,
+      "api": false,
+      "bulk": false,
+      "account": false
+    },
+    "verdict": "recommended",
+    "mikes_take": "Start here for a mystery phone number.",
+    "caveats": [
+      "not_fcra",
+      "opt_out_available"
+    ],
+    "added": "2026-12-15",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "familytreenow",
+    "name": "FamilyTreeNow",
+    "url": "https://www.familytreenow.com",
+    "category": "people-search",
+    "tags": [
+      "relatives"
+    ],
+    "coverage": "US",
+    "summary": "Name search that maps relatives and family connections.",
+    "good_for": "Finding relatives and family ties.",
+    "cost": "free",
+    "cost_notes": "",
+    "access": {
+      "web": true,
+      "api": false,
+      "bulk": false,
+      "account": false
+    },
+    "verdict": "recommended",
+    "mikes_take": "Sleeper pick for family connections.",
+    "caveats": [
+      "not_fcra",
+      "opt_out_available"
+    ],
+    "added": "2026-12-15",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "numlookup",
+    "name": "NumLookup",
+    "url": "https://www.numlookup.com",
+    "category": "people-search",
+    "tags": [
+      "reverse phone"
+    ],
+    "coverage": "US",
+    "summary": "Reverse phone lookup that names most US mobile numbers.",
+    "good_for": "Putting a name to a cell number.",
+    "cost": "free",
+    "cost_notes": "",
+    "access": {
+      "web": true,
+      "api": false,
+      "bulk": false,
+      "account": false
+    },
+    "verdict": "recommended",
+    "mikes_take": "Fast, no card, and good on mobiles.",
+    "caveats": [
+      "not_fcra",
+      "opt_out_available"
+    ],
+    "added": "2026-12-15",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "spydialer",
+    "name": "SpyDialer",
+    "url": "https://www.spydialer.com",
+    "category": "people-search",
+    "tags": [
+      "reverse phone"
+    ],
+    "coverage": "US",
+    "summary": "Reverse phone, name, and email lookup from public records.",
+    "good_for": "Quick reverse lookups without signing up.",
+    "cost": "free",
+    "cost_notes": "About 50 free lookups a day, no account.",
+    "access": {
+      "web": true,
+      "api": false,
+      "bulk": false,
+      "account": false
+    },
+    "verdict": "recommended",
+    "mikes_take": "Solid free reverse phone with a generous daily cap.",
+    "caveats": [
+      "not_fcra",
+      "opt_out_available",
+      "rate_limited"
+    ],
+    "added": "2026-12-15",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "truecaller",
+    "name": "Truecaller",
+    "url": "https://www.truecaller.com",
+    "category": "people-search",
+    "tags": [
+      "caller ID",
+      "spam"
+    ],
+    "coverage": "US",
+    "summary": "Crowdsourced caller-ID database with free reverse-number lookup.",
+    "good_for": "Identifying spam or unknown callers.",
+    "cost": "free",
+    "cost_notes": "",
+    "access": {
+      "web": true,
+      "api": false,
+      "bulk": false,
+      "account": false
+    },
+    "verdict": "use_with_care",
+    "mikes_take": "Huge coverage, but the data comes from users uploading their contacts. Use it knowing how it got there.",
+    "caveats": [
+      "not_fcra",
+      "privacy_sensitive"
+    ],
+    "added": "2026-12-15",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "whitepages",
+    "name": "Whitepages",
+    "url": "https://www.whitepages.com",
+    "category": "people-search",
+    "tags": [],
+    "coverage": "US",
+    "summary": "Well-known people and phone lookup with a limited free tier.",
+    "good_for": "Landline and business numbers, plus carrier and line type.",
+    "cost": "freemium",
+    "cost_notes": "Cell numbers, address history, and background reports need Premium (about $15-20/month).",
+    "access": {
+      "web": true,
+      "api": false,
+      "bulk": false,
+      "account": false
+    },
+    "verdict": "avoid",
+    "mikes_take": "The mildest of the freemium sites, but the useful part is paywalled. Try the free options first.",
+    "caveats": [
+      "not_fcra",
+      "paywall"
+    ],
+    "added": "2026-12-15",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "spokeo",
+    "name": "Spokeo",
+    "url": "https://www.spokeo.com",
+    "category": "people-search",
+    "tags": [],
+    "coverage": "US",
+    "summary": "People-search site that shows a \"we found results\" teaser.",
+    "good_for": "Nothing you can't get free elsewhere.",
+    "cost": "freemium",
+    "cost_notes": "Free shows only a teaser; every detail needs a subscription or trial.",
+    "access": {
+      "web": true,
+      "api": false,
+      "bulk": false,
+      "account": false
+    },
+    "verdict": "avoid",
+    "mikes_take": "Every actual detail is behind a subscription. Skip it.",
+    "caveats": [
+      "not_fcra",
+      "paywall"
+    ],
+    "added": "2026-12-15",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "beenverified",
+    "name": "BeenVerified",
+    "url": "https://www.beenverified.com",
+    "category": "people-search",
+    "tags": [],
+    "coverage": "US",
+    "summary": "People-search site that shows a \"we found results\" teaser.",
+    "good_for": "Nothing you can't get free elsewhere.",
+    "cost": "freemium",
+    "cost_notes": "Free shows only a teaser; every detail needs a subscription or trial.",
+    "access": {
+      "web": true,
+      "api": false,
+      "bulk": false,
+      "account": false
+    },
+    "verdict": "avoid",
+    "mikes_take": "Every actual detail is behind a subscription. Skip it.",
+    "caveats": [
+      "not_fcra",
+      "paywall"
+    ],
+    "added": "2026-12-15",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "intelius",
+    "name": "Intelius",
+    "url": "https://www.intelius.com",
+    "category": "people-search",
+    "tags": [],
+    "coverage": "US",
+    "summary": "People-search site that shows a \"we found results\" teaser.",
+    "good_for": "Nothing you can't get free elsewhere.",
+    "cost": "freemium",
+    "cost_notes": "Free shows only a teaser; every detail needs a subscription or trial.",
+    "access": {
+      "web": true,
+      "api": false,
+      "bulk": false,
+      "account": false
+    },
+    "verdict": "avoid",
+    "mikes_take": "Every actual detail is behind a subscription. Skip it.",
+    "caveats": [
+      "not_fcra",
+      "paywall"
+    ],
+    "added": "2026-12-15",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "truthfinder",
+    "name": "TruthFinder",
+    "url": "https://www.truthfinder.com",
+    "category": "people-search",
+    "tags": [],
+    "coverage": "US",
+    "summary": "People-search site that shows a \"we found results\" teaser.",
+    "good_for": "Nothing you can't get free elsewhere.",
+    "cost": "freemium",
+    "cost_notes": "Free shows only a teaser; every detail needs a subscription or trial.",
+    "access": {
+      "web": true,
+      "api": false,
+      "bulk": false,
+      "account": false
+    },
+    "verdict": "avoid",
+    "mikes_take": "Every actual detail is behind a subscription. Skip it.",
+    "caveats": [
+      "not_fcra",
+      "paywall"
+    ],
+    "added": "2026-12-15",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "pipl",
+    "name": "Pipl",
+    "url": "https://pipl.com",
+    "category": "people-search",
+    "tags": [],
+    "coverage": "US",
+    "summary": "People-search site that shows a \"we found results\" teaser.",
+    "good_for": "Nothing you can't get free elsewhere.",
+    "cost": "freemium",
+    "cost_notes": "Free shows only a teaser; every detail needs a subscription or trial.",
+    "access": {
+      "web": true,
+      "api": false,
+      "bulk": false,
+      "account": false
+    },
+    "verdict": "avoid",
+    "mikes_take": "Every actual detail is behind a subscription. Skip it.",
+    "caveats": [
+      "not_fcra",
+      "paywall"
+    ],
+    "added": "2026-12-15",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "nuwber",
+    "name": "Nuwber",
+    "url": "https://nuwber.com",
+    "category": "people-search",
+    "tags": [],
+    "coverage": "US",
+    "summary": "People-search site that shows a \"we found results\" teaser.",
+    "good_for": "Nothing you can't get free elsewhere.",
+    "cost": "freemium",
+    "cost_notes": "Free shows only a teaser; every detail needs a subscription or trial.",
+    "access": {
+      "web": true,
+      "api": false,
+      "bulk": false,
+      "account": false
+    },
+    "verdict": "avoid",
+    "mikes_take": "Every actual detail is behind a subscription. Skip it.",
+    "caveats": [
+      "not_fcra",
+      "paywall"
+    ],
+    "added": "2026-12-15",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "radaris",
+    "name": "Radaris",
+    "url": "https://radaris.com",
+    "category": "people-search",
+    "tags": [],
+    "coverage": "US",
+    "summary": "Former people-search site that walled its details behind a subscription.",
+    "good_for": "Nothing. It's listed so you know it's gone.",
+    "cost": "freemium",
+    "cost_notes": "",
+    "access": {
+      "web": true,
+      "api": false,
+      "bulk": false,
+      "account": false
+    },
+    "verdict": "avoid",
+    "mikes_take": "Shut down in 2026 by New Jersey Daniel's Law litigation. Old links you find elsewhere won't work.",
+    "caveats": [
+      "not_fcra",
+      "paywall",
+      "shut_down"
+    ],
+    "added": "2026-12-15",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "zabasearch",
+    "name": "ZabaSearch",
+    "url": "https://www.zabasearch.com",
+    "category": "people-search",
+    "tags": [],
+    "coverage": "US",
+    "summary": "People search that still shows up on \"free\" lists.",
+    "good_for": "A bare name-and-address check, at most.",
+    "cost": "freemium",
+    "cost_notes": "",
+    "access": {
+      "web": true,
+      "api": false,
+      "bulk": false,
+      "account": false
+    },
+    "verdict": "avoid",
+    "mikes_take": "Anything past a bare name and address goes to paid partners. Treat it as freemium.",
+    "caveats": [
+      "not_fcra",
+      "paywall",
+      "affiliate_funnel"
+    ],
+    "added": "2026-12-15",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "netr-online",
+    "name": "NETR Online public records directory",
+    "url": "https://publicrecords.netronline.com",
+    "category": "records-gateways",
+    "tags": [
+      "property",
+      "deeds",
+      "assessor"
+    ],
+    "coverage": "US",
+    "summary": "State-by-state, county-by-county directory of links to official assessor, recorder, and deed sites.",
+    "good_for": "Finding the right official property-records site for any county.",
+    "cost": "free",
+    "cost_notes": "The directory is free. Its Property Data Store and some county image portals are paid.",
+    "access": {
+      "web": true,
+      "api": false,
+      "bulk": false,
+      "account": false
+    },
+    "verdict": "recommended",
+    "mikes_take": "Navigate by state and county. A \"subscription required\" page means you've left the free part. Back out.",
+    "caveats": [
+      "paid_upsell_nearby"
+    ],
+    "added": "2026-12-15",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "black-book-online",
+    "name": "Black Book Online",
+    "url": "https://www.blackbookonline.info",
+    "category": "records-gateways",
+    "tags": [
+      "directory"
+    ],
+    "coverage": "US",
+    "summary": "Free directory of thousands of public-record sites by state and record type, no login.",
+    "good_for": "Finding the one database a specific county actually puts online.",
+    "cost": "free",
+    "cost_notes": "",
+    "access": {
+      "web": true,
+      "api": false,
+      "bulk": false,
+      "account": false
+    },
+    "verdict": "recommended",
+    "mikes_take": "A pure directory: every link goes to an official source.",
+    "caveats": [],
+    "added": "2026-12-15",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "brb-free-resource-center",
+    "name": "BRB Free Resource Center",
+    "url": "https://www.brbpub.com",
+    "category": "records-gateways",
+    "tags": [],
+    "coverage": "US",
+    "summary": "State-by-state index of free public-record sites, plus a record-vendor finder.",
+    "good_for": "Locating an obscure official source.",
+    "cost": "free",
+    "cost_notes": "",
+    "access": {
+      "web": true,
+      "api": false,
+      "bulk": false,
+      "account": false
+    },
+    "verdict": "use_with_care",
+    "mikes_take": "Now run by Intelius, so it nudges you to paid reports. Use the free state links only.",
+    "caveats": [
+      "affiliate_funnel",
+      "paid_upsell_nearby"
+    ],
+    "added": "2026-12-15",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "searchsystems",
+    "name": "SearchSystems.net",
+    "url": "https://www.searchsystems.net",
+    "category": "records-gateways",
+    "tags": [],
+    "coverage": "US",
+    "summary": "The original free public-records directory (since 1996), by state, county, and record type, linking only to official sources.",
+    "good_for": "Finding the official source for a record type in a specific place.",
+    "cost": "free",
+    "cost_notes": "The directory links are free. The name-search box routes to paid background-check sites.",
+    "access": {
+      "web": true,
+      "api": false,
+      "bulk": false,
+      "account": false
+    },
+    "verdict": "use_with_care",
+    "mikes_take": "Use the directory links. Never the name-search box; that routes to BeenVerified's paid teaser.",
+    "caveats": [
+      "affiliate_funnel",
+      "paid_upsell_nearby"
+    ],
+    "added": "2026-12-15",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "voteref",
+    "name": "VoteRef",
+    "url": "https://voteref.com",
+    "category": "voter",
+    "tags": [],
+    "coverage": "US",
+    "summary": "Search registered voters by name or address: home address, age, party, registration date, precinct, and past voting.",
+    "good_for": "Confirming where someone is registered and whether they've voted.",
+    "cost": "free",
+    "cost_notes": "Free, no account.",
+    "access": {
+      "web": true,
+      "api": false,
+      "bulk": false,
+      "account": false
+    },
+    "verdict": "recommended",
+    "mikes_take": "Voter rolls, finally searchable. About 30+ states, and coverage shifts as states sue.",
+    "caveats": [
+      "state_use_limits"
+    ],
+    "added": "2026-12-15",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "judyrecords",
+    "name": "Judyrecords",
+    "url": "https://www.judyrecords.com",
+    "category": "courts",
+    "tags": [],
+    "coverage": "US",
+    "summary": "Free full-text search of hundreds of millions of US court cases.",
+    "good_for": "A fast first sweep of court cases by name.",
+    "cost": "free",
+    "cost_notes": "",
+    "access": {
+      "web": true,
+      "api": false,
+      "bulk": false,
+      "account": false
+    },
+    "verdict": "recommended",
+    "mikes_take": "The fastest first pass. Common names merge different people's cases, so confirm a hit.",
+    "caveats": [],
+    "added": "2026-12-15",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "courtlistener",
+    "name": "CourtListener",
+    "url": "https://www.courtlistener.com",
+    "category": "courts",
+    "tags": [
+      "federal courts",
+      "nonprofit"
+    ],
+    "coverage": "US",
+    "summary": "Free Law Project's archive of federal and many state appellate opinions, dockets, oral arguments, and judge profiles.",
+    "good_for": "Finding federal cases and filings without paying PACER's per-page fees.",
+    "cost": "free",
+    "cost_notes": "",
+    "access": {
+      "web": true,
+      "api": true,
+      "bulk": true,
+      "account": false
+    },
+    "api": {
+      "docs": "https://www.courtlistener.com/help/api/",
+      "auth": "token"
+    },
+    "verdict": "recommended",
+    "mikes_take": "Check here before paying PACER. Someone may already have pulled the document you need.",
+    "caveats": [],
+    "added": "2026-12-15",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "recap",
+    "name": "RECAP browser extension",
+    "url": "https://free.law/recap/",
+    "category": "courts",
+    "tags": [
+      "federal courts",
+      "browser extension"
+    ],
+    "coverage": "US",
+    "summary": "Free extension that adds PACER documents you buy to CourtListener's public archive, and shows you what others already added.",
+    "good_for": "Making PACER cheaper for you and free for everyone after you.",
+    "cost": "free",
+    "cost_notes": "",
+    "access": {
+      "web": true,
+      "api": false,
+      "bulk": false,
+      "account": false
+    },
+    "verdict": "recommended",
+    "mikes_take": "Install it if you ever touch PACER.",
+    "caveats": [],
+    "added": "2026-12-15",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "pacer",
+    "name": "PACER",
+    "url": "https://pacer.uscourts.gov",
+    "category": "courts",
+    "tags": [],
+    "coverage": "US",
+    "summary": "The federal courts' official records system.",
+    "good_for": "Federal documents that aren't in CourtListener yet.",
+    "cost": "paid",
+    "cost_notes": "Per-page document fees; fees are waived if you stay under $30 in a quarter.",
+    "access": {
+      "web": true,
+      "api": false,
+      "bulk": false,
+      "account": true
+    },
+    "verdict": "use_with_care",
+    "mikes_take": "Official but metered. Check CourtListener first.",
+    "caveats": [
+      "account_required"
+    ],
+    "added": "2026-12-15",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "trellis",
+    "name": "Trellis",
+    "url": "https://trellis.law",
+    "category": "courts",
+    "tags": [],
+    "coverage": "US",
+    "summary": "Aggregated state trial-court records.",
+    "good_for": "State trial-court cases that the free sites miss.",
+    "cost": "freemium",
+    "cost_notes": "Some free access; full search is paid.",
+    "access": {
+      "web": true,
+      "api": false,
+      "bulk": false,
+      "account": false
+    },
+    "verdict": "use_with_care",
+    "mikes_take": "Useful for state trial courts. Expect a paywall for depth.",
+    "caveats": [
+      "paywall"
+    ],
+    "added": "2026-12-15",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "ct-judicial-case-lookup",
+    "name": "CT Judicial Branch case look-up",
+    "url": "https://www.jud.ct.gov",
+    "category": "courts",
+    "tags": [
+      "Connecticut"
+    ],
+    "coverage": "CT",
+    "summary": "Statewide Connecticut case search across civil, family, criminal, motor vehicle, housing, and small claims, all 15 judicial districts.",
+    "good_for": "Checking Connecticut court cases by party name.",
+    "cost": "free",
+    "cost_notes": "",
+    "access": {
+      "web": true,
+      "api": false,
+      "bulk": false,
+      "account": false
+    },
+    "verdict": "recommended",
+    "mikes_take": "Excellent and official. One search covers the whole state; probate is a separate free lookup.",
+    "caveats": [],
+    "added": "2026-12-15",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "sec-edgar",
+    "name": "SEC EDGAR full-text search",
+    "url": "https://www.sec.gov/edgar/search/",
+    "category": "business",
+    "tags": [],
+    "coverage": "US",
+    "summary": "Full-text search of public-company filings: annual and quarterly reports, proxies, insider trades.",
+    "good_for": "Digging into a public company or its insiders.",
+    "cost": "free",
+    "cost_notes": "",
+    "access": {
+      "web": true,
+      "api": true,
+      "bulk": true,
+      "account": false
+    },
+    "api": {
+      "docs": "https://www.sec.gov/search-filings/edgar-application-programming-interfaces",
+      "auth": "none"
+    },
+    "verdict": "recommended",
+    "mikes_take": "The source. Everything else repackages it.",
+    "caveats": [],
+    "added": "2026-12-15",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "opencorporates",
+    "name": "OpenCorporates",
+    "url": "https://opencorporates.com",
+    "category": "business",
+    "tags": [],
+    "coverage": "Global",
+    "summary": "One search across company registries in 140+ jurisdictions: entity status, address, officers, filing history.",
+    "good_for": "Finding which state or country a company is registered in.",
+    "cost": "free",
+    "cost_notes": "Web search is free. The API needs a key, and heavy or commercial use is paid.",
+    "access": {
+      "web": true,
+      "api": true,
+      "bulk": false,
+      "account": false
+    },
+    "api": {
+      "docs": "https://api.opencorporates.com/",
+      "auth": "api_key"
+    },
+    "verdict": "recommended",
+    "mikes_take": "Fast first pass. Confirm anything important on that state's own Secretary of State site.",
+    "caveats": [],
+    "added": "2026-12-15",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "propublica-nonprofit-explorer",
+    "name": "ProPublica Nonprofit Explorer",
+    "url": "https://projects.propublica.org/nonprofits/",
+    "category": "business",
+    "tags": [],
+    "coverage": "US",
+    "summary": "Full-text search of about 3 million nonprofit tax filings (Form 990).",
+    "good_for": "Seeing a nonprofit's board, top salaries, contractors, and grants.",
+    "cost": "free",
+    "cost_notes": "",
+    "access": {
+      "web": true,
+      "api": true,
+      "bulk": false,
+      "account": false
+    },
+    "api": {
+      "docs": "https://projects.propublica.org/nonprofits/api",
+      "auth": "none"
+    },
+    "verdict": "recommended",
+    "mikes_take": "Who runs a charity and what they're paid, free.",
+    "caveats": [],
+    "added": "2026-12-15",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "littlesis",
+    "name": "LittleSis",
+    "url": "https://littlesis.org",
+    "category": "business",
+    "tags": [
+      "relationships",
+      "power mapping"
+    ],
+    "coverage": "US",
+    "summary": "Who-knows-who database: 300K+ people and 1.8M+ relationships through board seats, donations, and lobbying.",
+    "good_for": "Mapping the connections around powerful people and companies.",
+    "cost": "free",
+    "cost_notes": "",
+    "access": {
+      "web": true,
+      "api": false,
+      "bulk": false,
+      "account": false
+    },
+    "verdict": "recommended",
+    "mikes_take": "Shows the connections people-search sites can't.",
+    "caveats": [],
+    "added": "2026-12-15",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "ct-business-records",
+    "name": "CT Business Records Search",
+    "url": "https://business.ct.gov",
+    "category": "business",
+    "tags": [
+      "Connecticut"
+    ],
+    "coverage": "CT",
+    "summary": "Connecticut business entity search by name, ID, or registered agent; e-filed records open as free PDFs.",
+    "good_for": "Finding the officers and agent behind a Connecticut business.",
+    "cost": "free",
+    "cost_notes": "",
+    "access": {
+      "web": true,
+      "api": false,
+      "bulk": false,
+      "account": false
+    },
+    "verdict": "recommended",
+    "mikes_take": "The official CT source (formerly CONCORD).",
+    "caveats": [],
+    "added": "2026-12-15",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "ct-ucc-search",
+    "name": "CT UCC lien search",
+    "url": "https://portal.ct.gov/sots/business-services/v5-site-navigation/business-services-searches",
+    "category": "business",
+    "tags": [
+      "Connecticut",
+      "liens"
+    ],
+    "coverage": "CT",
+    "summary": "Search Connecticut UCC lien filings by debtor or secured party.",
+    "good_for": "Seeing whether a CT business or person has pledged assets as collateral.",
+    "cost": "free",
+    "cost_notes": "",
+    "access": {
+      "web": true,
+      "api": false,
+      "bulk": false,
+      "account": false
+    },
+    "verdict": "recommended",
+    "mikes_take": "Free from the Secretary of the State. No middleman fee needed.",
+    "caveats": [],
+    "added": "2026-12-15",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "npi-registry",
+    "name": "NPI Registry (NPPES)",
+    "url": "https://npiregistry.cms.hhs.gov",
+    "category": "licenses",
+    "tags": [],
+    "coverage": "US",
+    "summary": "Official registry of every US healthcare provider: NPI number, practice address, phone, specialty, license.",
+    "good_for": "Verifying a doctor or provider and finding their practice.",
+    "cost": "free",
+    "cost_notes": "",
+    "access": {
+      "web": true,
+      "api": true,
+      "bulk": false,
+      "account": false
+    },
+    "api": {
+      "docs": "https://npiregistry.cms.hhs.gov/api-page",
+      "auth": "none"
+    },
+    "verdict": "recommended",
+    "mikes_take": "Official and free. The CAPTCHA is the only hurdle.",
+    "caveats": [],
+    "added": "2026-12-15",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "fcc-uls",
+    "name": "FCC ULS license search",
+    "url": "https://www.fcc.gov/uls",
+    "category": "licenses",
+    "tags": [
+      "ham radio"
+    ],
+    "coverage": "US",
+    "summary": "FCC license search, including ham radio licensees with name and mailing address.",
+    "good_for": "Putting a name to an address when the person holds an FCC license.",
+    "cost": "free",
+    "cost_notes": "",
+    "access": {
+      "web": true,
+      "api": false,
+      "bulk": false,
+      "account": false
+    },
+    "verdict": "recommended",
+    "mikes_take": "A quiet way to find an address.",
+    "caveats": [],
+    "added": "2026-12-15",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "faa-airmen-inquiry",
+    "name": "FAA Airmen Inquiry",
+    "url": "https://amsrvs.registry.faa.gov/airmeninquiry/",
+    "category": "licenses",
+    "tags": [
+      "pilots"
+    ],
+    "coverage": "US",
+    "summary": "Lookup of certified pilots and mechanics by name, with city and state.",
+    "good_for": "Verifying a pilot or aircraft mechanic.",
+    "cost": "free",
+    "cost_notes": "",
+    "access": {
+      "web": true,
+      "api": false,
+      "bulk": false,
+      "account": false
+    },
+    "verdict": "recommended",
+    "mikes_take": "Official FAA source. Pair it with the FAA aircraft registry for owners.",
+    "caveats": [],
+    "added": "2026-12-15",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "finra-brokercheck",
+    "name": "FINRA BrokerCheck",
+    "url": "https://brokercheck.finra.org",
+    "category": "licenses",
+    "tags": [
+      "finance"
+    ],
+    "coverage": "US",
+    "summary": "Brokers and advisers: 10 years of employment, licenses, customer complaints, and regulatory actions.",
+    "good_for": "Vetting a financial professional before you hand over money.",
+    "cost": "free",
+    "cost_notes": "",
+    "access": {
+      "web": true,
+      "api": false,
+      "bulk": false,
+      "account": false
+    },
+    "verdict": "recommended",
+    "mikes_take": "Deep and little-known. Check every adviser here.",
+    "caveats": [],
+    "added": "2026-12-15",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "sec-iapd",
+    "name": "SEC Investment Adviser Public Disclosure",
+    "url": "https://adviserinfo.sec.gov",
+    "category": "licenses",
+    "tags": [
+      "finance"
+    ],
+    "coverage": "US",
+    "summary": "Investment adviser search with Form ADV filings.",
+    "good_for": "Checking an investment adviser firm's disclosures.",
+    "cost": "free",
+    "cost_notes": "",
+    "access": {
+      "web": true,
+      "api": false,
+      "bulk": false,
+      "account": false
+    },
+    "verdict": "recommended",
+    "mikes_take": "Pair it with BrokerCheck.",
+    "caveats": [],
+    "added": "2026-12-15",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "nmls-consumer-access",
+    "name": "NMLS Consumer Access",
+    "url": "https://www.nmlsconsumeraccess.org",
+    "category": "licenses",
+    "tags": [
+      "mortgage"
+    ],
+    "coverage": "US",
+    "summary": "Mortgage loan originators: name, employer, license, and regulatory actions.",
+    "good_for": "Vetting a mortgage lender or loan officer.",
+    "cost": "free",
+    "cost_notes": "",
+    "access": {
+      "web": true,
+      "api": false,
+      "bulk": false,
+      "account": false
+    },
+    "verdict": "recommended",
+    "mikes_take": "Check your loan officer before you sign anything.",
+    "caveats": [],
+    "added": "2026-12-15",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "docinfo",
+    "name": "DocInfo",
+    "url": "https://www.docinfo.org",
+    "category": "licenses",
+    "tags": [
+      "doctors"
+    ],
+    "coverage": "US",
+    "summary": "Physician licenses across states plus board actions, from the Federation of State Medical Boards.",
+    "good_for": "Checking a doctor's licenses and discipline in every state.",
+    "cost": "free",
+    "cost_notes": "",
+    "access": {
+      "web": true,
+      "api": false,
+      "bulk": false,
+      "account": false
+    },
+    "verdict": "recommended",
+    "mikes_take": "Catches discipline from other states that a single state board won't show.",
+    "caveats": [],
+    "added": "2026-12-15",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "ct-elicense",
+    "name": "CT eLicense",
+    "url": "https://www.elicense.ct.gov",
+    "category": "licenses",
+    "tags": [
+      "Connecticut",
+      "contractors"
+    ],
+    "coverage": "CT",
+    "summary": "Connecticut professional and occupational license lookup: contractors, health, trades, notaries.",
+    "good_for": "Verifying a Connecticut contractor or tradesperson before hiring.",
+    "cost": "free",
+    "cost_notes": "",
+    "access": {
+      "web": true,
+      "api": false,
+      "bulk": false,
+      "account": false
+    },
+    "verdict": "recommended",
+    "mikes_take": "Check any CT contractor here before you hire.",
+    "caveats": [],
+    "added": "2026-12-15",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "qrz",
+    "name": "QRZ.com",
+    "url": "https://www.qrz.com",
+    "category": "licenses",
+    "tags": [
+      "ham radio"
+    ],
+    "coverage": "US",
+    "summary": "Ham radio operator directory: name, address, and license class from FCC data.",
+    "good_for": "Finding details on a licensed ham operator.",
+    "cost": "free",
+    "cost_notes": "",
+    "access": {
+      "web": true,
+      "api": false,
+      "bulk": false,
+      "account": false
+    },
+    "verdict": "recommended",
+    "mikes_take": "Definitive when the person is a ham. HamQTH and HamCall are alternatives.",
+    "caveats": [],
+    "added": "2026-12-15",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "orcid",
+    "name": "ORCID",
+    "url": "https://orcid.org",
+    "category": "licenses",
+    "tags": [],
+    "coverage": "Global",
+    "summary": "Researcher profiles with affiliations, publications, and education.",
+    "good_for": "Confirming a researcher's background.",
+    "cost": "free",
+    "cost_notes": "",
+    "access": {
+      "web": true,
+      "api": true,
+      "bulk": false,
+      "account": false
+    },
+    "api": {
+      "docs": "https://info.orcid.org/documentation/features/public-api/",
+      "auth": "token"
+    },
+    "verdict": "recommended",
+    "mikes_take": "Definitive for academics.",
+    "caveats": [],
+    "added": "2026-12-15",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "google-scholar",
+    "name": "Google Scholar",
+    "url": "https://scholar.google.com",
+    "category": "licenses",
+    "tags": [],
+    "coverage": "Global",
+    "summary": "Search of academic papers, authors, and citations.",
+    "good_for": "Seeing someone's academic footprint.",
+    "cost": "free",
+    "cost_notes": "",
+    "access": {
+      "web": true,
+      "api": false,
+      "bulk": false,
+      "account": false
+    },
+    "verdict": "recommended",
+    "mikes_take": "Quick check of a researcher's body of work.",
+    "caveats": [],
+    "added": "2026-12-15",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "muck-rack",
+    "name": "Muck Rack",
+    "url": "https://muckrack.com",
+    "category": "licenses",
+    "tags": [],
+    "coverage": "US",
+    "summary": "Journalist directory: outlet, beat, and articles.",
+    "good_for": "Finding a journalist's outlet and recent work.",
+    "cost": "freemium",
+    "cost_notes": "",
+    "access": {
+      "web": true,
+      "api": false,
+      "bulk": false,
+      "account": false
+    },
+    "verdict": "use_with_care",
+    "mikes_take": "Free profiles are useful; the contact tools are paid.",
+    "caveats": [
+      "paywall"
+    ],
+    "added": "2026-12-15",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "fec-individual-contributions",
+    "name": "FEC Individual Contributions",
+    "url": "https://www.fec.gov/data/receipts/individual-contributions/",
+    "category": "political-donations",
+    "tags": [
+      "campaign finance",
+      "federal"
+    ],
+    "coverage": "US",
+    "summary": "Every itemized federal political donation over $200: donor name, employer, occupation, city, amount, and recipient.",
+    "good_for": "Seeing who funds a candidate or PAC, or what a person gives to.",
+    "cost": "free",
+    "cost_notes": "No account needed. Bulk downloads and an API (free key) are also available.",
+    "access": {
+      "web": true,
+      "api": true,
+      "bulk": true,
+      "account": false
+    },
+    "api": {
+      "docs": "https://api.open.fec.gov/developers/",
+      "auth": "api_key"
+    },
+    "verdict": "recommended",
+    "mikes_take": "The official source. Start here before any third-party donor site.",
+    "caveats": [],
+    "added": "2026-12-15",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "opensecrets-donor-lookup",
+    "name": "OpenSecrets Donor Lookup",
+    "url": "https://www.opensecrets.org/donor-lookup",
+    "category": "political-donations",
+    "tags": [],
+    "coverage": "US",
+    "summary": "Donor search over FEC data with sorting by date or amount.",
+    "good_for": "Quick donor lookups with friendlier sorting than the FEC site.",
+    "cost": "freemium",
+    "cost_notes": "Basic lookups free; full donor search and exports in paid OS Pro. API discontinued April 2025.",
+    "access": {
+      "web": true,
+      "api": false,
+      "bulk": false,
+      "account": false
+    },
+    "verdict": "use_with_care",
+    "mikes_take": "Still handy for quick lookups, but the full donor search and exports moved to the paid OpenSecrets Pro.",
+    "caveats": [
+      "paywall"
+    ],
+    "added": "2026-12-15",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "followthemoney",
+    "name": "FollowTheMoney",
+    "url": "https://www.followthemoney.org",
+    "category": "political-donations",
+    "tags": [
+      "state elections"
+    ],
+    "coverage": "US",
+    "summary": "State-level elections, candidates, and contributions across all 50 states.",
+    "good_for": "State campaign money, the gap the federal-only FEC leaves.",
+    "cost": "free",
+    "cost_notes": "",
+    "access": {
+      "web": true,
+      "api": false,
+      "bulk": false,
+      "account": false
+    },
+    "verdict": "use_with_care",
+    "mikes_take": "Closing December 31, 2026. Use it while you can, then go to each state's own campaign-finance site.",
+    "caveats": [
+      "closing_soon"
+    ],
+    "added": "2026-12-15",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "familysearch",
+    "name": "FamilySearch",
+    "url": "https://www.familysearch.org",
+    "category": "vital-records",
+    "tags": [],
+    "coverage": "Global",
+    "summary": "Huge free genealogy collection: births, marriages, deaths, census, and the Social Security Death Index.",
+    "good_for": "Confirming a death or tracing a family tree.",
+    "cost": "free_with_account",
+    "cost_notes": "",
+    "access": {
+      "web": true,
+      "api": false,
+      "bulk": false,
+      "account": true
+    },
+    "verdict": "recommended",
+    "mikes_take": "Massive and free with an account. The SSDI is strongest for deaths around 1962-2014.",
+    "caveats": [
+      "account_required"
+    ],
+    "added": "2026-12-15",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "find-a-grave",
+    "name": "Find A Grave",
+    "url": "https://www.findagrave.com",
+    "category": "vital-records",
+    "tags": [],
+    "coverage": "Global",
+    "summary": "220M+ memorials with cemetery, dates, and often family links and photos.",
+    "good_for": "Confirming a death and finding family members.",
+    "cost": "free",
+    "cost_notes": "",
+    "access": {
+      "web": true,
+      "api": false,
+      "bulk": false,
+      "account": false
+    },
+    "verdict": "recommended",
+    "mikes_take": "Often links whole families together.",
+    "caveats": [],
+    "added": "2026-12-15",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "billiongraves",
+    "name": "BillionGraves",
+    "url": "https://billiongraves.com",
+    "category": "vital-records",
+    "tags": [],
+    "coverage": "Global",
+    "summary": "GPS-tagged headstone images and burial records.",
+    "good_for": "Finding a grave's exact location.",
+    "cost": "free",
+    "cost_notes": "",
+    "access": {
+      "web": true,
+      "api": false,
+      "bulk": false,
+      "account": false
+    },
+    "verdict": "recommended",
+    "mikes_take": "Good complement to Find A Grave.",
+    "caveats": [],
+    "added": "2026-12-15",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "legacy-com",
+    "name": "Legacy.com",
+    "url": "https://www.legacy.com",
+    "category": "vital-records",
+    "tags": [],
+    "coverage": "US",
+    "summary": "The largest free obituary database, drawn from 2,800+ newspapers.",
+    "good_for": "Mapping a family through surviving relatives listed in obituaries.",
+    "cost": "free",
+    "cost_notes": "",
+    "access": {
+      "web": true,
+      "api": false,
+      "bulk": false,
+      "account": false
+    },
+    "verdict": "recommended",
+    "mikes_take": "Obituaries list survivors, which makes them great family maps.",
+    "caveats": [],
+    "added": "2026-12-15",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "chronicling-america",
+    "name": "Chronicling America",
+    "url": "https://chroniclingamerica.loc.gov",
+    "category": "vital-records",
+    "tags": [],
+    "coverage": "US",
+    "summary": "Library of Congress archive of historic US newspapers, 1700s-1960s.",
+    "good_for": "Finding older notices, obituaries, and local news.",
+    "cost": "free",
+    "cost_notes": "",
+    "access": {
+      "web": true,
+      "api": true,
+      "bulk": true,
+      "account": false
+    },
+    "api": {
+      "docs": "https://www.loc.gov/apis/",
+      "auth": "none"
+    },
+    "verdict": "recommended",
+    "mikes_take": "Historic newspapers, free from the Library of Congress.",
+    "caveats": [],
+    "added": "2026-12-15",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "bop-inmate-locator",
+    "name": "BOP Inmate Locator",
+    "url": "https://www.bop.gov/inmateloc/",
+    "category": "inmates",
+    "tags": [],
+    "coverage": "US",
+    "summary": "Federal Bureau of Prisons search for inmates since 1982, with facility and release date.",
+    "good_for": "Finding someone in federal custody.",
+    "cost": "free",
+    "cost_notes": "",
+    "access": {
+      "web": true,
+      "api": false,
+      "bulk": false,
+      "account": false
+    },
+    "verdict": "recommended",
+    "mikes_take": "The official federal source. Never pay a third-party site for this.",
+    "caveats": [],
+    "added": "2026-12-15",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "vinelink",
+    "name": "VINELink",
+    "url": "https://www.vinelink.com",
+    "category": "inmates",
+    "tags": [],
+    "coverage": "US",
+    "summary": "Custody status across participating states and counties, with optional release notifications.",
+    "good_for": "Checking custody status or getting alerted on a release.",
+    "cost": "free",
+    "cost_notes": "",
+    "access": {
+      "web": true,
+      "api": false,
+      "bulk": false,
+      "account": false
+    },
+    "verdict": "recommended",
+    "mikes_take": "Custody status plus free release alerts.",
+    "caveats": [],
+    "added": "2026-12-15",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "nsopw",
+    "name": "NSOPW (national sex offender search)",
+    "url": "https://www.nsopw.gov",
+    "category": "inmates",
+    "tags": [],
+    "coverage": "US",
+    "summary": "Department of Justice search across every state and tribal sex-offender registry.",
+    "good_for": "Checking a name or neighborhood against every registry at once.",
+    "cost": "free",
+    "cost_notes": "",
+    "access": {
+      "web": true,
+      "api": false,
+      "bulk": false,
+      "account": false
+    },
+    "verdict": "recommended",
+    "mikes_take": "One search across every registry.",
+    "caveats": [],
+    "added": "2026-12-15",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "family-watchdog",
+    "name": "Family Watchdog",
+    "url": "https://www.familywatchdog.us",
+    "category": "inmates",
+    "tags": [],
+    "coverage": "US",
+    "summary": "Map of registered offenders near an address.",
+    "good_for": "Seeing registered offenders around a home or school.",
+    "cost": "free",
+    "cost_notes": "",
+    "access": {
+      "web": true,
+      "api": false,
+      "bulk": false,
+      "account": false
+    },
+    "verdict": "recommended",
+    "mikes_take": "Maps offenders near an address, free.",
+    "caveats": [],
+    "added": "2026-12-15",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "epieos",
+    "name": "Epieos",
+    "url": "https://epieos.com",
+    "category": "osint",
+    "tags": [],
+    "coverage": "US",
+    "summary": "Reverse email lookup: linked accounts, profile photo, and breach hits.",
+    "good_for": "Checking what accounts an email address is tied to.",
+    "cost": "freemium",
+    "cost_notes": "Free tier: Google, email-checker, and Skype results with a heavy watermark. LinkedIn and full modules need the Osinter plan (EUR 29.99/month).",
+    "access": {
+      "web": true,
+      "api": false,
+      "bulk": false,
+      "account": false
+    },
+    "verdict": "use_with_care",
+    "mikes_take": "Good free email checker, but the full tool is a paid plan.",
+    "caveats": [
+      "paywall"
+    ],
+    "added": "2026-12-15",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "holehe",
+    "name": "Holehe",
+    "url": "https://github.com/megadose/holehe",
+    "category": "osint",
+    "tags": [
+      "open source",
+      "command line"
+    ],
+    "coverage": "Global",
+    "summary": "Open-source tool that checks whether an email is registered on 100+ sites.",
+    "good_for": "Finding which services an email address uses.",
+    "cost": "free",
+    "cost_notes": "",
+    "access": {
+      "web": true,
+      "api": false,
+      "bulk": false,
+      "account": false
+    },
+    "verdict": "recommended",
+    "mikes_take": "Command-line only, but free and thorough.",
+    "caveats": [],
+    "added": "2026-12-15",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "have-i-been-pwned",
+    "name": "Have I Been Pwned",
+    "url": "https://haveibeenpwned.com",
+    "category": "osint",
+    "tags": [],
+    "coverage": "Global",
+    "summary": "Check whether an email address appears in known data breaches.",
+    "good_for": "Seeing if your own accounts were exposed, or confirming an address is real.",
+    "cost": "free",
+    "cost_notes": "The website is free; the breach-search API needs a paid key.",
+    "access": {
+      "web": true,
+      "api": true,
+      "bulk": false,
+      "account": false
+    },
+    "api": {
+      "docs": "https://haveibeenpwned.com/API/v3",
+      "auth": "api_key"
+    },
+    "verdict": "recommended",
+    "mikes_take": "Check your own email first.",
+    "caveats": [],
+    "added": "2026-12-15",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "melissa-lookups",
+    "name": "Melissa Lookups",
+    "url": "https://lookups.melissa.com",
+    "category": "osint",
+    "tags": [],
+    "coverage": "US",
+    "summary": "Free address, phone, email, and name lookups from a data-quality company.",
+    "good_for": "Verifying that an address, phone, or email is real.",
+    "cost": "free_with_account",
+    "cost_notes": "",
+    "access": {
+      "web": true,
+      "api": false,
+      "bulk": false,
+      "account": true
+    },
+    "verdict": "recommended",
+    "mikes_take": "Free with daily credits. The Chrome extension is just a shortcut to this site, not a separate database.",
+    "caveats": [
+      "account_required",
+      "rate_limited"
+    ],
+    "added": "2026-12-15",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "yandex-images",
+    "name": "Yandex Images",
+    "url": "https://yandex.com/images/",
+    "category": "osint",
+    "tags": [
+      "reverse image"
+    ],
+    "coverage": "Global",
+    "summary": "Reverse image search, widely considered the strongest free face matching.",
+    "good_for": "Finding other photos of the same person.",
+    "cost": "free",
+    "cost_notes": "",
+    "access": {
+      "web": true,
+      "api": false,
+      "bulk": false,
+      "account": false
+    },
+    "verdict": "use_with_care",
+    "mikes_take": "Strongest free face match, but it's Russian-run. Don't upload anything sensitive.",
+    "caveats": [
+      "privacy_sensitive"
+    ],
+    "added": "2026-12-15",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "google-lens",
+    "name": "Google Lens / Images",
+    "url": "https://images.google.com",
+    "category": "osint",
+    "tags": [
+      "reverse image"
+    ],
+    "coverage": "Global",
+    "summary": "Reverse image search for objects, places, and where an exact image appears.",
+    "good_for": "Finding where a photo came from.",
+    "cost": "free",
+    "cost_notes": "",
+    "access": {
+      "web": true,
+      "api": false,
+      "bulk": false,
+      "account": false
+    },
+    "verdict": "recommended",
+    "mikes_take": "Best for objects, places, and finding an image's source.",
+    "caveats": [],
+    "added": "2026-12-15",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "bing-visual-search",
+    "name": "Bing Visual Search",
+    "url": "https://www.bing.com/visualsearch",
+    "category": "osint",
+    "tags": [
+      "reverse image"
+    ],
+    "coverage": "Global",
+    "summary": "Microsoft's reverse image search.",
+    "good_for": "A second opinion to Google Lens.",
+    "cost": "free",
+    "cost_notes": "",
+    "access": {
+      "web": true,
+      "api": false,
+      "bulk": false,
+      "account": false
+    },
+    "verdict": "recommended",
+    "mikes_take": "Worth a second run when Google comes up short.",
+    "caveats": [],
+    "added": "2026-12-15",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "tineye",
+    "name": "TinEye",
+    "url": "https://tineye.com",
+    "category": "osint",
+    "tags": [
+      "reverse image"
+    ],
+    "coverage": "Global",
+    "summary": "Finds exact copies of an image and tracks where it's been reused, across billions indexed.",
+    "good_for": "Spotting a stolen or recycled photo, like a fake profile picture.",
+    "cost": "free",
+    "cost_notes": "",
+    "access": {
+      "web": true,
+      "api": false,
+      "bulk": false,
+      "account": false
+    },
+    "verdict": "recommended",
+    "mikes_take": "Best for catching reused photos.",
+    "caveats": [],
+    "added": "2026-12-15",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "pimeyes",
+    "name": "PimEyes",
+    "url": "https://pimeyes.com",
+    "category": "osint",
+    "tags": [],
+    "coverage": "Global",
+    "summary": "Face-recognition search engine.",
+    "good_for": "Confirming a face appears online somewhere.",
+    "cost": "freemium",
+    "cost_notes": "About 5 free searches a day with blurred thumbnails; source links start at $29.99/month.",
+    "access": {
+      "web": true,
+      "api": false,
+      "bulk": false,
+      "account": false
+    },
+    "verdict": "avoid",
+    "mikes_take": "Free tells you there's a match; paying tells you where. Barely usable free.",
+    "caveats": [
+      "paywall",
+      "privacy_sensitive"
+    ],
+    "added": "2026-12-15",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "facecheck-id",
+    "name": "FaceCheck.ID",
+    "url": "https://facecheck.id",
+    "category": "osint",
+    "tags": [],
+    "coverage": "Global",
+    "summary": "Face-recognition search with blurred previews and confidence scores.",
+    "good_for": "Generating leads from a face photo.",
+    "cost": "freemium",
+    "cost_notes": "Profile links cost credits (about $6 for 36), Bitcoin or Litecoin only.",
+    "access": {
+      "web": true,
+      "api": false,
+      "bulk": false,
+      "account": false
+    },
+    "verdict": "avoid",
+    "mikes_take": "Links cost crypto-only credits, and about 23% of matches were wrong in independent tests.",
+    "caveats": [
+      "paywall",
+      "privacy_sensitive"
+    ],
+    "added": "2026-12-15",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "whatsmyname",
+    "name": "WhatsMyName",
+    "url": "https://whatsmyname.app",
+    "category": "osint",
+    "tags": [
+      "username"
+    ],
+    "coverage": "Global",
+    "summary": "Checks a username across 600+ sites in one go.",
+    "good_for": "Finding every account using a given handle.",
+    "cost": "free",
+    "cost_notes": "",
+    "access": {
+      "web": true,
+      "api": false,
+      "bulk": false,
+      "account": false
+    },
+    "verdict": "recommended",
+    "mikes_take": "The quickest username sweep there is.",
+    "caveats": [],
+    "added": "2026-12-15",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "sherlock",
+    "name": "Sherlock",
+    "url": "https://github.com/sherlock-project/sherlock",
+    "category": "osint",
+    "tags": [
+      "username",
+      "open source",
+      "command line"
+    ],
+    "coverage": "Global",
+    "summary": "Open-source tool that hunts a username across about 400 platforms.",
+    "good_for": "Username searches from the command line.",
+    "cost": "free",
+    "cost_notes": "",
+    "access": {
+      "web": true,
+      "api": false,
+      "bulk": false,
+      "account": false
+    },
+    "verdict": "recommended",
+    "mikes_take": "Classic, free, and reliable.",
+    "caveats": [],
+    "added": "2026-12-15",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "maigret",
+    "name": "Maigret",
+    "url": "https://github.com/soxoj/maigret",
+    "category": "osint",
+    "tags": [
+      "username",
+      "open source",
+      "command line"
+    ],
+    "coverage": "Global",
+    "summary": "Open-source username search that also pulls profile metadata.",
+    "good_for": "Going deeper than Sherlock on a username.",
+    "cost": "free",
+    "cost_notes": "",
+    "access": {
+      "web": true,
+      "api": false,
+      "bulk": false,
+      "account": false
+    },
+    "verdict": "recommended",
+    "mikes_take": "Like Sherlock, but grabs profile details too.",
+    "caveats": [],
+    "added": "2026-12-15",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "idcrawl",
+    "name": "IDCrawl",
+    "url": "https://www.idcrawl.com",
+    "category": "osint",
+    "tags": [
+      "social media"
+    ],
+    "coverage": "US",
+    "summary": "Links usernames and social profiles back to a real name.",
+    "good_for": "Connecting a social account to a person.",
+    "cost": "free",
+    "cost_notes": "",
+    "access": {
+      "web": true,
+      "api": false,
+      "bulk": false,
+      "account": false
+    },
+    "verdict": "recommended",
+    "mikes_take": "Better than the data brokers for the social-media layer.",
+    "caveats": [],
+    "added": "2026-12-15",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "webmii",
+    "name": "WebMii",
+    "url": "https://webmii.com",
+    "category": "osint",
+    "tags": [],
+    "coverage": "Global",
+    "summary": "Global web-presence search with a visibility score, plus reverse email and IP.",
+    "good_for": "Searching outside the US, or when US sites come up empty.",
+    "cost": "free",
+    "cost_notes": "",
+    "access": {
+      "web": true,
+      "api": false,
+      "bulk": false,
+      "account": false
+    },
+    "verdict": "recommended",
+    "mikes_take": "Good when US sites come up empty.",
+    "caveats": [],
+    "added": "2026-12-15",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "social-searcher",
+    "name": "Social Searcher",
+    "url": "https://www.social-searcher.com",
+    "category": "osint",
+    "tags": [
+      "social media"
+    ],
+    "coverage": "Global",
+    "summary": "Real-time search of public social-media posts and mentions.",
+    "good_for": "Seeing what's being said about a name right now.",
+    "cost": "free",
+    "cost_notes": "",
+    "access": {
+      "web": true,
+      "api": false,
+      "bulk": false,
+      "account": false
+    },
+    "verdict": "recommended",
+    "mikes_take": "Real-time public post search, no sign-up.",
+    "caveats": [],
+    "added": "2026-12-15",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "usersearch-org",
+    "name": "usersearch.org",
+    "url": "https://www.usersearch.org",
+    "category": "osint",
+    "tags": [
+      "username"
+    ],
+    "coverage": "Global",
+    "summary": "Reverse username search across 10 to 315+ sites, depending on tier.",
+    "good_for": "A broader username sweep.",
+    "cost": "freemium",
+    "cost_notes": "",
+    "access": {
+      "web": true,
+      "api": false,
+      "bulk": false,
+      "account": false
+    },
+    "verdict": "use_with_care",
+    "mikes_take": "The free tier covers far fewer sites.",
+    "caveats": [
+      "paywall"
+    ],
+    "added": "2026-12-15",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "intelx",
+    "name": "Intelligence X",
+    "url": "https://intelx.io",
+    "category": "osint",
+    "tags": [],
+    "coverage": "Global",
+    "summary": "Search of leaked data, breaches, and darknet archives.",
+    "good_for": "Checking your own exposure in leaks.",
+    "cost": "freemium",
+    "cost_notes": "",
+    "access": {
+      "web": true,
+      "api": false,
+      "bulk": false,
+      "account": false
+    },
+    "verdict": "use_with_care",
+    "mikes_take": "Gray area. Only use it to check your own exposure.",
+    "caveats": [
+      "self_check_only",
+      "paywall"
+    ],
+    "added": "2026-12-15",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "dehashed",
+    "name": "DeHashed",
+    "url": "https://dehashed.com",
+    "category": "osint",
+    "tags": [],
+    "coverage": "Global",
+    "summary": "Search of breached credentials and leaked records.",
+    "good_for": "Checking your own exposure in breaches.",
+    "cost": "freemium",
+    "cost_notes": "",
+    "access": {
+      "web": true,
+      "api": false,
+      "bulk": false,
+      "account": false
+    },
+    "verdict": "use_with_care",
+    "mikes_take": "Gray area. Only use it to check your own exposure.",
+    "caveats": [
+      "self_check_only",
+      "paywall"
+    ],
+    "added": "2026-12-15",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "osint-framework",
+    "name": "OSINT Framework",
+    "url": "https://osintframework.com",
+    "category": "toolkits",
+    "tags": [],
+    "coverage": "Global",
+    "summary": "Browsable tree of free investigation tools by category.",
+    "good_for": "Finding the right tool for an unusual search.",
+    "cost": "free",
+    "cost_notes": "",
+    "access": {
+      "web": true,
+      "api": false,
+      "bulk": false,
+      "account": false
+    },
+    "verdict": "recommended",
+    "mikes_take": "The field's standard map.",
+    "caveats": [],
+    "added": "2026-12-15",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "bellingcat-toolkit",
+    "name": "Bellingcat Online Investigation Toolkit",
+    "url": "https://www.bellingcat.com/resources/",
+    "category": "toolkits",
+    "tags": [],
+    "coverage": "Global",
+    "summary": "Tool catalog curated by investigative journalists, with a dedicated People category.",
+    "good_for": "Finding vetted tools, including international phone directories.",
+    "cost": "free",
+    "cost_notes": "",
+    "access": {
+      "web": true,
+      "api": false,
+      "bulk": false,
+      "account": false
+    },
+    "verdict": "recommended",
+    "mikes_take": "Curated by people who use these for real.",
+    "caveats": [],
+    "added": "2026-12-15",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "inteltechniques-tools",
+    "name": "IntelTechniques Search Tools",
+    "url": "https://inteltechniques.com/tools/",
+    "category": "toolkits",
+    "tags": [],
+    "coverage": "US",
+    "summary": "Michael Bazzell's free web-form search tools, focused on people.",
+    "good_for": "Running many people searches from one place.",
+    "cost": "free",
+    "cost_notes": "",
+    "access": {
+      "web": true,
+      "api": false,
+      "bulk": false,
+      "account": false
+    },
+    "verdict": "recommended",
+    "mikes_take": "Built by one of the field's best-known teachers.",
+    "caveats": [],
+    "added": "2026-12-15",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "max-intel",
+    "name": "Max Intel",
+    "url": "https://maxintel.org",
+    "category": "toolkits",
+    "tags": [],
+    "coverage": "Global",
+    "summary": "About 100 free, no-signup investigation tools: people, email, username, phone, courts, vital records.",
+    "good_for": "A one-stop page of free lookups.",
+    "cost": "free",
+    "cost_notes": "",
+    "access": {
+      "web": true,
+      "api": false,
+      "bulk": false,
+      "account": false
+    },
+    "verdict": "recommended",
+    "mikes_take": "No signup anywhere. Nice.",
+    "caveats": [],
+    "added": "2026-12-15",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "usaspending",
+    "name": "USAspending.gov",
+    "url": "https://www.usaspending.gov",
+    "category": "federal-data",
+    "tags": [],
+    "coverage": "US",
+    "summary": "Every federal contract, grant, loan, and direct payment, searchable by recipient name and location.",
+    "good_for": "Linking a person or company to federal money.",
+    "cost": "free",
+    "cost_notes": "",
+    "access": {
+      "web": true,
+      "api": true,
+      "bulk": true,
+      "account": false
+    },
+    "api": {
+      "docs": "https://api.usaspending.gov",
+      "auth": "none"
+    },
+    "verdict": "recommended",
+    "mikes_take": "What resellers charge $10k a year for, free.",
+    "caveats": [],
+    "added": "2026-12-15",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "sam-gov",
+    "name": "SAM.gov",
+    "url": "https://sam.gov",
+    "category": "federal-data",
+    "tags": [],
+    "coverage": "US",
+    "summary": "Entities registered to do business with the federal government, plus the exclusions (debarment) list.",
+    "good_for": "Checking whether a company is barred from federal contracts.",
+    "cost": "free",
+    "cost_notes": "",
+    "access": {
+      "web": true,
+      "api": true,
+      "bulk": false,
+      "account": false
+    },
+    "api": {
+      "docs": "https://open.gsa.gov/api/entity-api/",
+      "auth": "api_key"
+    },
+    "verdict": "recommended",
+    "mikes_take": "The debarment list alone is worth the bookmark.",
+    "caveats": [],
+    "added": "2026-12-15",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "cms-open-payments",
+    "name": "CMS Open Payments",
+    "url": "https://openpaymentsdata.cms.gov",
+    "category": "federal-data",
+    "tags": [],
+    "coverage": "US",
+    "summary": "Payments from drug and device makers to doctors and teaching hospitals, by name and amount.",
+    "good_for": "Seeing who pays your doctor.",
+    "cost": "free",
+    "cost_notes": "",
+    "access": {
+      "web": true,
+      "api": true,
+      "bulk": true,
+      "account": false
+    },
+    "api": {
+      "docs": "https://openpaymentsdata.cms.gov/about/api",
+      "auth": "none"
+    },
+    "verdict": "recommended",
+    "mikes_take": "Who pays your doctor. Surprisingly revealing.",
+    "caveats": [],
+    "added": "2026-12-15",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "uspto",
+    "name": "USPTO patent & trademark search",
+    "url": "https://www.uspto.gov",
+    "category": "federal-data",
+    "tags": [],
+    "coverage": "US",
+    "summary": "Free patent and trademark searches listing inventor and assignee names with city and state.",
+    "good_for": "Tracing people and companies in a technical or business field.",
+    "cost": "free",
+    "cost_notes": "",
+    "access": {
+      "web": true,
+      "api": false,
+      "bulk": false,
+      "account": false
+    },
+    "verdict": "recommended",
+    "mikes_take": "Inventor names come with a city and state.",
+    "caveats": [],
+    "added": "2026-12-15",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "foia-gov",
+    "name": "FOIA.gov",
+    "url": "https://www.foia.gov",
+    "category": "federal-data",
+    "tags": [],
+    "coverage": "US",
+    "summary": "The front door to the Freedom of Information Act: find the agency, file a request, browse reading rooms.",
+    "good_for": "Requesting federal records.",
+    "cost": "free",
+    "cost_notes": "",
+    "access": {
+      "web": true,
+      "api": false,
+      "bulk": false,
+      "account": false
+    },
+    "verdict": "recommended",
+    "mikes_take": "Start any FOIA request here.",
+    "caveats": [],
+    "added": "2026-12-15",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "muckrock",
+    "name": "MuckRock",
+    "url": "https://www.muckrock.com",
+    "category": "federal-data",
+    "tags": [],
+    "coverage": "US",
+    "summary": "Searchable archive of FOIA requests and the documents they released; you can file your own too.",
+    "good_for": "Finding documents someone already pried loose.",
+    "cost": "free",
+    "cost_notes": "",
+    "access": {
+      "web": true,
+      "api": false,
+      "bulk": false,
+      "account": false
+    },
+    "verdict": "recommended",
+    "mikes_take": "Search what others already got before you file.",
+    "caveats": [],
+    "added": "2026-12-15",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "the-black-vault",
+    "name": "The Black Vault",
+    "url": "https://www.theblackvault.com",
+    "category": "federal-data",
+    "tags": [],
+    "coverage": "US",
+    "summary": "Large library of previously released federal documents.",
+    "good_for": "Browsing declassified and FOIA-released files.",
+    "cost": "free",
+    "cost_notes": "",
+    "access": {
+      "web": true,
+      "api": false,
+      "bulk": false,
+      "account": false
+    },
+    "verdict": "recommended",
+    "mikes_take": "A huge library of released files.",
+    "caveats": [],
+    "added": "2026-12-15",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "data-gov",
+    "name": "Data.gov",
+    "url": "https://data.gov",
+    "category": "federal-data",
+    "tags": [],
+    "coverage": "US",
+    "summary": "The master catalog of 250,000+ federal datasets.",
+    "good_for": "Finding any federal dataset.",
+    "cost": "free",
+    "cost_notes": "The new Catalog API uses a free key.",
+    "access": {
+      "web": true,
+      "api": true,
+      "bulk": true,
+      "account": false
+    },
+    "api": {
+      "docs": "https://catalog.data.gov/",
+      "auth": "api_key"
+    },
+    "verdict": "recommended",
+    "mikes_take": "Start broad here.",
+    "caveats": [],
+    "added": "2026-12-15",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "catic-ct-land-records",
+    "name": "CATIC Connecticut land-records directory",
+    "url": "https://catic.com/agents/resources/land-records/connecticut",
+    "category": "property",
+    "tags": [
+      "Connecticut",
+      "land records"
+    ],
+    "coverage": "CT",
+    "summary": "Every Connecticut town, linked straight to its land-records portal.",
+    "good_for": "Finding deeds, mortgages, and liens for any CT town.",
+    "cost": "free",
+    "cost_notes": "",
+    "access": {
+      "web": true,
+      "api": false,
+      "bulk": false,
+      "account": false
+    },
+    "verdict": "recommended",
+    "mikes_take": "The single best bookmark for CT land records. Connecticut has no county recorders.",
+    "caveats": [],
+    "added": "2026-12-15",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "ct-town-clerks-portal",
+    "name": "CT Town Clerks' Portal",
+    "url": "https://connecticut-townclerks-records.com",
+    "category": "property",
+    "tags": [
+      "Connecticut",
+      "land records"
+    ],
+    "coverage": "CT",
+    "summary": "Shared land-records portal used directly by many Connecticut towns.",
+    "good_for": "Searching deeds and liens in participating CT towns.",
+    "cost": "free",
+    "cost_notes": "Index searches are free; document images cost a small fee in some towns.",
+    "access": {
+      "web": true,
+      "api": false,
+      "bulk": false,
+      "account": false
+    },
+    "verdict": "recommended",
+    "mikes_take": "Many central CT towns run their land records here.",
+    "caveats": [],
+    "added": "2026-12-15",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "uslandrecords",
+    "name": "US Land Records",
+    "url": "https://www.uslandrecords.com",
+    "category": "property",
+    "tags": [
+      "Connecticut",
+      "land records"
+    ],
+    "coverage": "CT",
+    "summary": "Land-records portal used by many towns.",
+    "good_for": "Searching deeds in towns that use this vendor.",
+    "cost": "free",
+    "cost_notes": "Index is usually free; images vary by town.",
+    "access": {
+      "web": true,
+      "api": false,
+      "bulk": false,
+      "account": false
+    },
+    "verdict": "recommended",
+    "mikes_take": "Another common CT town-clerk vendor.",
+    "caveats": [],
+    "added": "2026-12-15",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "vgsi-assessor",
+    "name": "Vision Government Solutions assessor databases",
+    "url": "https://gis.vgsi.com",
+    "category": "property",
+    "tags": [
+      "Connecticut",
+      "assessor"
+    ],
+    "coverage": "CT",
+    "summary": "Town assessor databases: owner, assessed value, square footage, last sale, full property card.",
+    "good_for": "Getting the official property card for a home.",
+    "cost": "free",
+    "cost_notes": "",
+    "access": {
+      "web": true,
+      "api": false,
+      "bulk": false,
+      "account": false
+    },
+    "verdict": "recommended",
+    "mikes_take": "Most CT towns: use gis.vgsi.com/<town>ct/ (for example newbritainct). The official baseline beats any estimate.",
+    "caveats": [],
+    "added": "2026-12-15",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "zillow-zestimate",
+    "name": "Zillow Zestimate",
+    "url": "https://www.zillow.com/how-much-is-my-home-worth/",
+    "category": "property",
+    "tags": [],
+    "coverage": "US",
+    "summary": "Automated home-value estimate with the widest coverage (about 104M homes).",
+    "good_for": "One estimate among several.",
+    "cost": "free",
+    "cost_notes": "",
+    "access": {
+      "web": true,
+      "api": false,
+      "bulk": false,
+      "account": false
+    },
+    "verdict": "recommended",
+    "mikes_take": "Widest coverage. Never trust a single estimate; run three or four and anchor to the assessor card.",
+    "caveats": [],
+    "added": "2026-12-15",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "redfin-estimate",
+    "name": "Redfin Estimate",
+    "url": "https://www.redfin.com/what-is-my-home-worth",
+    "category": "property",
+    "tags": [],
+    "coverage": "US",
+    "summary": "Automated home-value estimate; the most accurate of the big three for homes not on the market.",
+    "good_for": "A sharper estimate in well-covered areas.",
+    "cost": "free",
+    "cost_notes": "",
+    "access": {
+      "web": true,
+      "api": false,
+      "bulk": false,
+      "account": false
+    },
+    "verdict": "recommended",
+    "mikes_take": "Most accurate off-market of the big three. Thin in rural areas.",
+    "caveats": [],
+    "added": "2026-12-15",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "realtor-com-estimate",
+    "name": "Realtor.com home value",
+    "url": "https://www.realtor.com/myhome",
+    "category": "property",
+    "tags": [],
+    "coverage": "US",
+    "summary": "Home-value estimate that blends three providers.",
+    "good_for": "A built-in cross-check.",
+    "cost": "free",
+    "cost_notes": "",
+    "access": {
+      "web": true,
+      "api": false,
+      "bulk": false,
+      "account": false
+    },
+    "verdict": "recommended",
+    "mikes_take": "Blends three valuation models, so it's a cross-check on its own.",
+    "caveats": [],
+    "added": "2026-12-15",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "homes-com",
+    "name": "Homes.com",
+    "url": "https://www.homes.com",
+    "category": "property",
+    "tags": [],
+    "coverage": "US",
+    "summary": "Listings site with its own home-value estimate.",
+    "good_for": "Another independent estimate.",
+    "cost": "free",
+    "cost_notes": "",
+    "access": {
+      "web": true,
+      "api": false,
+      "bulk": false,
+      "account": false
+    },
+    "verdict": "recommended",
+    "mikes_take": "One more independent read.",
+    "caveats": [],
+    "added": "2026-12-15",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "chase-home-value",
+    "name": "Chase home value estimator",
+    "url": "https://www.chase.com/personal/mortgage/calculators-resources/home-value-estimator",
+    "category": "property",
+    "tags": [],
+    "coverage": "US",
+    "summary": "Bank home-value estimator built on thousands of data sources; lets you adjust home details.",
+    "good_for": "A lender's view of value.",
+    "cost": "free",
+    "cost_notes": "",
+    "access": {
+      "web": true,
+      "api": false,
+      "bulk": false,
+      "account": false
+    },
+    "verdict": "recommended",
+    "mikes_take": "Different data pipeline from the listing sites, which makes it good triangulation.",
+    "caveats": [],
+    "added": "2026-12-15",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "bofa-home-value",
+    "name": "Bank of America Real Estate Center",
+    "url": "https://homevaluerealestatecenter.bankofamerica.com",
+    "category": "property",
+    "tags": [],
+    "coverage": "US",
+    "summary": "Bank home-value estimator.",
+    "good_for": "A lender's view of value.",
+    "cost": "free",
+    "cost_notes": "",
+    "access": {
+      "web": true,
+      "api": false,
+      "bulk": false,
+      "account": false
+    },
+    "verdict": "recommended",
+    "mikes_take": "Another lender pipeline for triangulation.",
+    "caveats": [],
+    "added": "2026-12-15",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "remax-home-value",
+    "name": "RE/MAX home value",
+    "url": "https://www.remax.com",
+    "category": "property",
+    "tags": [],
+    "coverage": "US",
+    "summary": "Home-value estimate shown as a range.",
+    "good_for": "Seeing a value range instead of one number.",
+    "cost": "free",
+    "cost_notes": "",
+    "access": {
+      "web": true,
+      "api": false,
+      "bulk": false,
+      "account": false
+    },
+    "verdict": "recommended",
+    "mikes_take": "Gives a range, which is more honest.",
+    "caveats": [],
+    "added": "2026-12-15",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "pennymac-home-value",
+    "name": "PennyMac home value",
+    "url": "https://www.pennymacusa.com",
+    "category": "property",
+    "tags": [],
+    "coverage": "US",
+    "summary": "Lender home-value estimate.",
+    "good_for": "A lender's view of value.",
+    "cost": "free",
+    "cost_notes": "",
+    "access": {
+      "web": true,
+      "api": false,
+      "bulk": false,
+      "account": false
+    },
+    "verdict": "recommended",
+    "mikes_take": "One more lender read.",
+    "caveats": [],
+    "added": "2026-12-15",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "movoto-home-value",
+    "name": "Movoto home value",
+    "url": "https://www.movoto.com/home-value/",
+    "category": "property",
+    "tags": [],
+    "coverage": "US",
+    "summary": "Home-value estimate tool.",
+    "good_for": "Another estimate.",
+    "cost": "free",
+    "cost_notes": "",
+    "access": {
+      "web": true,
+      "api": false,
+      "bulk": false,
+      "account": false
+    },
+    "verdict": "recommended",
+    "mikes_take": "Fine as one of several.",
+    "caveats": [],
+    "added": "2026-12-15",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "eppraisal",
+    "name": "Eppraisal",
+    "url": "https://www.eppraisal.com",
+    "category": "property",
+    "tags": [],
+    "coverage": "US",
+    "summary": "Home-value estimate plus nearby comparable sales.",
+    "good_for": "Seeing comps alongside the estimate.",
+    "cost": "free",
+    "cost_notes": "",
+    "access": {
+      "web": true,
+      "api": false,
+      "bulk": false,
+      "account": false
+    },
+    "verdict": "recommended",
+    "mikes_take": "The comps are the useful part.",
+    "caveats": [],
+    "added": "2026-12-15",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "homelight-home-value",
+    "name": "HomeLight home value",
+    "url": "https://www.homelight.com/home-value-estimator",
+    "category": "property",
+    "tags": [],
+    "coverage": "US",
+    "summary": "Own estimate, with a route to a free agent market analysis.",
+    "good_for": "Getting a free agent's comparative analysis.",
+    "cost": "free",
+    "cost_notes": "",
+    "access": {
+      "web": true,
+      "api": false,
+      "bulk": false,
+      "account": false
+    },
+    "verdict": "recommended",
+    "mikes_take": "Expect an agent to follow up.",
+    "caveats": [
+      "paid_upsell_nearby"
+    ],
+    "added": "2026-12-15",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "opendoor",
+    "name": "Opendoor",
+    "url": "https://www.opendoor.com",
+    "category": "property",
+    "tags": [],
+    "coverage": "US",
+    "summary": "Instant cash offer on your home.",
+    "good_for": "Getting a real, address-specific floor price.",
+    "cost": "free",
+    "cost_notes": "",
+    "access": {
+      "web": true,
+      "api": false,
+      "bulk": false,
+      "account": false
+    },
+    "verdict": "recommended",
+    "mikes_take": "A real offer, so it works as your floor.",
+    "caveats": [],
+    "added": "2026-12-15",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "offerpad",
+    "name": "Offerpad",
+    "url": "https://www.offerpad.com",
+    "category": "property",
+    "tags": [],
+    "coverage": "US",
+    "summary": "Instant cash offer on your home.",
+    "good_for": "A second floor-price offer.",
+    "cost": "free",
+    "cost_notes": "",
+    "access": {
+      "web": true,
+      "api": false,
+      "bulk": false,
+      "account": false
+    },
+    "verdict": "recommended",
+    "mikes_take": "Compare it with Opendoor.",
+    "caveats": [],
+    "added": "2026-12-15",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "rpr",
+    "name": "RPR (Realtors Property Resource)",
+    "url": "https://www.narrpr.com",
+    "category": "property",
+    "tags": [],
+    "coverage": "US",
+    "summary": "Realtor-association valuation built on MLS data.",
+    "good_for": "A higher-signal estimate than consumer models.",
+    "cost": "free",
+    "cost_notes": "",
+    "access": {
+      "web": true,
+      "api": false,
+      "bulk": false,
+      "account": false
+    },
+    "verdict": "use_with_care",
+    "mikes_take": "Under-used. Built for Realtors, so consumers usually get RPR reports through an agent.",
+    "caveats": [
+      "account_required"
+    ],
+    "added": "2026-12-15",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "ownerly",
+    "name": "Ownerly",
+    "url": "https://www.ownerly.com",
+    "category": "property",
+    "tags": [],
+    "coverage": "US",
+    "summary": "Aggregates several home-value estimates.",
+    "good_for": "Nothing you can't do free yourself.",
+    "cost": "freemium",
+    "cost_notes": "",
+    "access": {
+      "web": true,
+      "api": false,
+      "bulk": false,
+      "account": false
+    },
+    "verdict": "avoid",
+    "mikes_take": "Aggregates estimates, then paywalls them. Run the free ones yourself.",
+    "caveats": [
+      "paywall"
+    ],
+    "added": "2026-12-15",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "bankrate-home-value",
+    "name": "Bankrate home value",
+    "url": "https://www.bankrate.com",
+    "category": "property",
+    "tags": [],
+    "coverage": "US",
+    "summary": "Home-value tool that uses Zillow's data.",
+    "good_for": "Nothing; it's Zillow underneath.",
+    "cost": "free",
+    "cost_notes": "",
+    "access": {
+      "web": true,
+      "api": false,
+      "bulk": false,
+      "account": false
+    },
+    "verdict": "avoid",
+    "mikes_take": "Just Zillow under the hood. Not an independent read.",
+    "caveats": [],
+    "added": "2026-12-15",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "fcc-asr",
+    "name": "FCC Antenna Structure Registration",
+    "url": "https://wireless2.fcc.gov/UlsApp/AsrSearch/asrRegistrationSearch.jsp",
+    "category": "telecom",
+    "tags": [
+      "FCC",
+      "towers"
+    ],
+    "coverage": "US",
+    "summary": "Official registry of tall antenna structures: owner name and address, coordinates, registration.",
+    "good_for": "Finding who owns a tall tower.",
+    "cost": "free",
+    "cost_notes": "",
+    "access": {
+      "web": true,
+      "api": false,
+      "bulk": true,
+      "account": false
+    },
+    "verdict": "recommended",
+    "mikes_take": "Official, but only covers structures about 200 ft and up or near airports. Most rooftop antennas aren't in it.",
+    "caveats": [],
+    "added": "2026-12-15",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "fcc-broadband-map",
+    "name": "FCC National Broadband Map",
+    "url": "https://broadbandmap.fcc.gov",
+    "category": "telecom",
+    "tags": [
+      "FCC",
+      "coverage"
+    ],
+    "coverage": "US",
+    "summary": "Carrier 3G/4G/5G and broadband coverage by provider, downloadable by state.",
+    "good_for": "Checking real coverage at an address before you move or buy.",
+    "cost": "free",
+    "cost_notes": "",
+    "access": {
+      "web": true,
+      "api": false,
+      "bulk": true,
+      "account": false
+    },
+    "verdict": "recommended",
+    "mikes_take": "Coverage maps straight from what carriers report to the FCC.",
+    "caveats": [],
+    "added": "2026-12-15",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "cellmapper",
+    "name": "CellMapper",
+    "url": "https://www.cellmapper.net",
+    "category": "telecom",
+    "tags": [
+      "crowdsourced"
+    ],
+    "coverage": "Global",
+    "summary": "Crowdsourced map of individual antennas, sectors, and bands, 2G through 5G.",
+    "good_for": "Seeing exactly which antennas are on a tower.",
+    "cost": "free_with_account",
+    "cost_notes": "Some map features need a free account.",
+    "access": {
+      "web": true,
+      "api": false,
+      "bulk": false,
+      "account": false
+    },
+    "verdict": "recommended",
+    "mikes_take": "The best detail on the actual array on a tower.",
+    "caveats": [],
+    "added": "2026-12-15",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "opencellid",
+    "name": "OpenCelliD",
+    "url": "https://opencellid.org",
+    "category": "telecom",
+    "tags": [],
+    "coverage": "Global",
+    "summary": "The largest open cell-ID database, about 40M cells, CC BY-SA.",
+    "good_for": "Locating cell towers from cell IDs.",
+    "cost": "free",
+    "cost_notes": "",
+    "access": {
+      "web": true,
+      "api": true,
+      "bulk": true,
+      "account": true
+    },
+    "api": {
+      "docs": "https://wiki.opencellid.org/wiki/API",
+      "auth": "api_key"
+    },
+    "verdict": "recommended",
+    "mikes_take": "Largest open database of its kind.",
+    "caveats": [
+      "account_required"
+    ],
+    "added": "2026-12-15",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "wigle",
+    "name": "WiGLE",
+    "url": "https://wigle.net",
+    "category": "telecom",
+    "tags": [],
+    "coverage": "Global",
+    "summary": "Crowdsourced map of cell towers alongside Wi-Fi and Bluetooth.",
+    "good_for": "Mapping wireless signals in an area.",
+    "cost": "free",
+    "cost_notes": "",
+    "access": {
+      "web": true,
+      "api": true,
+      "bulk": false,
+      "account": true
+    },
+    "api": {
+      "docs": "https://api.wigle.net/",
+      "auth": "api_key"
+    },
+    "verdict": "recommended",
+    "mikes_take": "Free with an account, plus an API.",
+    "caveats": [
+      "account_required"
+    ],
+    "added": "2026-12-15",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "beacondb",
+    "name": "BeaconDB",
+    "url": "https://beacondb.net",
+    "category": "telecom",
+    "tags": [],
+    "coverage": "Global",
+    "summary": "Public-domain successor to Mozilla's retired location service, crowdsourced.",
+    "good_for": "Open location data for apps.",
+    "cost": "free",
+    "cost_notes": "",
+    "access": {
+      "web": true,
+      "api": false,
+      "bulk": false,
+      "account": false
+    },
+    "verdict": "use_with_care",
+    "mikes_take": "Still in development. Ignore anything still citing Mozilla Location Service; that's gone.",
+    "caveats": [],
+    "added": "2026-12-15",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "radiocells",
+    "name": "radiocells.org",
+    "url": "https://radiocells.org",
+    "category": "telecom",
+    "tags": [],
+    "coverage": "Global",
+    "summary": "Open cell and Wi-Fi map, successor to openBmap.",
+    "good_for": "Another open cell map.",
+    "cost": "free",
+    "cost_notes": "",
+    "access": {
+      "web": true,
+      "api": false,
+      "bulk": false,
+      "account": false
+    },
+    "verdict": "use_with_care",
+    "mikes_take": "Confirm it's live before relying on it.",
+    "caveats": [],
+    "added": "2026-12-15",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "antennasearch",
+    "name": "AntennaSearch",
+    "url": "https://www.antennasearch.com",
+    "category": "telecom",
+    "tags": [],
+    "coverage": "US",
+    "summary": "Address search for nearby towers and antennas: owner, contact, frequencies, pending applications.",
+    "good_for": "Seeing what's near an address in plain language.",
+    "cost": "free",
+    "cost_notes": "",
+    "access": {
+      "web": true,
+      "api": false,
+      "bulk": false,
+      "account": false
+    },
+    "verdict": "recommended",
+    "mikes_take": "Easiest by-address lookup. It inherits FCC's limits, so cross-check with CellMapper.",
+    "caveats": [],
+    "added": "2026-12-15",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "cellreception",
+    "name": "CellReception.com",
+    "url": "https://www.cellreception.com",
+    "category": "telecom",
+    "tags": [],
+    "coverage": "US",
+    "summary": "Consumer-friendly tower lookup built on FCC data.",
+    "good_for": "A quick look at towers near you.",
+    "cost": "free",
+    "cost_notes": "",
+    "access": {
+      "web": true,
+      "api": false,
+      "bulk": false,
+      "account": false
+    },
+    "verdict": "use_with_care",
+    "mikes_take": "Fine for a quick look; can be stale.",
+    "caveats": [],
+    "added": "2026-12-15",
+    "reviewed": "2026-12-15"
+  },
+  {
+    "id": "celltowermaps",
+    "name": "CellTowerMaps.com",
+    "url": "https://www.celltowermaps.com",
+    "category": "telecom",
+    "tags": [],
+    "coverage": "US",
+    "summary": "Map and directory of about 2.8M sites from FCC licensing, with CSV export.",
+    "good_for": "Exporting tower lists.",
+    "cost": "free",
+    "cost_notes": "",
+    "access": {
+      "web": true,
+      "api": false,
+      "bulk": true,
+      "account": false
+    },
+    "verdict": "use_with_care",
+    "mikes_take": "Handy exports; same FCC limits as the others.",
+    "caveats": [],
+    "added": "2026-12-15",
+    "reviewed": "2026-12-15"
+  }
+]

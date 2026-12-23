@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>databytes — Big Mike's Bytes</title>
+<meta name="description" content="Free data sources, honestly described and re-checked on a schedule.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800;900&family=Inter:wght@400;500;600&family=Space+Mono:wght@400;700&display=swap">
+<style>
+  *{box-sizing:border-box}
+  body{margin:0;background:#F4F1EA;color:#111;font-family:'Inter',system-ui,sans-serif;font-size:15px;line-height:1.5}
+  a{color:#111}
+  .wrap{max-width:1100px;margin:0 auto;padding:0 24px}
+  .disp{font-family:'Archivo',sans-serif;font-weight:900;text-transform:uppercase}
+  .mono{font-family:'Space Mono',ui-monospace,monospace}
+  header{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;padding:20px 0;border-bottom:3px dashed #111}
+  .logo{display:inline-block;font-family:'Archivo',sans-serif;font-weight:900;font-size:20px;color:#111;text-decoration:none;
+        background:#fff;border:3px solid #111;padding:3px 10px;transform:rotate(-1.5deg)}
+  .preview{font-family:'Space Mono',monospace;font-weight:700;font-size:12px;background:#FFE94D;border:2px solid #111;padding:5px 10px;transform:rotate(1.5deg)}
+  .hero{padding:36px 0 18px}
+  .hero h1{font-size:clamp(40px,7vw,72px);line-height:.9;letter-spacing:-.03em;margin:0 0 14px}
+  .hero h1 .k{color:#fff;background:#111;padding:0 8px}
+  .hero p{max-width:640px;margin:0 0 6px;font-size:16px}
+  .count{font-family:'Space Mono',monospace;font-size:13px;margin-top:12px}
+  .controls{position:sticky;top:0;z-index:5;background:#F4F1EA;padding:14px 0;border-bottom:3px solid #111;display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+  .search{flex:999 1 260px;min-width:0;display:flex;border:3px solid #111;background:#fff}
+  .search input{flex:1;min-width:0;border:0;padding:11px 12px;font:15px 'Space Mono',monospace;background:#fff;color:#111}
+  select{border:3px solid #111;background:#fff;padding:9px 10px;font:14px 'Inter',sans-serif;max-width:100%}
+  .chips{display:flex;flex-wrap:wrap;gap:6px}
+  .chip{font:700 12px 'Space Mono',monospace;text-transform:uppercase;border:2px solid #111;background:#fff;padding:7px 10px;cursor:pointer;min-height:36px}
+  .chip[aria-pressed="true"]{background:#111;color:#fff}
+  .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+  section.cat{margin:34px 0 0}
+  section.cat h2{display:inline-block;font-size:24px;margin:0 0 6px;background:#111;color:#F4F1EA;padding:3px 12px}
+  .catnote{font-size:13.5px;border:2px dashed #111;background:#fff;padding:10px 12px;margin:10px 0 0;max-width:820px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:16px;margin-top:14px}
+  .card{background:#fff;border:3px solid #111;padding:18px;display:flex;flex-direction:column;gap:8px}
+  .card.avoid{background:#fbeaea}
+  .card.use_with_care{background:#fffbe6}
+  .top{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+  .badge{font:700 11px 'Space Mono',monospace;text-transform:uppercase;border:2px solid #111;padding:2px 7px}
+  .b-recommended{background:#111;color:#fff}
+  .b-use_with_care{background:#FFE94D}
+  .b-avoid{background:#E01B1B;color:#fff;border-color:#E01B1B}
+  .tag{font:11.5px 'Space Mono',monospace;border:1px solid #111;padding:1px 6px;background:#F4F1EA}
+  .card h3{font-family:'Archivo',sans-serif;font-weight:900;font-size:20px;line-height:1.1;margin:2px 0 0}
+  .card h3 a{text-decoration:none}
+  .card h3 a:hover{text-decoration:underline}
+  .card p{margin:0}
+  .gf{font-size:14px;color:#333}
+  .take{border-left:5px solid #E01B1B;padding:4px 0 4px 10px;font-weight:600;font-size:14.5px}
+  .take span{font:700 11px 'Space Mono',monospace;color:#E01B1B;display:block;text-transform:uppercase}
+  .cost{font-size:13px;color:#333}
+  .flags{display:flex;flex-wrap:wrap;gap:5px}
+  .flag{font:11px 'Space Mono',monospace;background:#111;color:#fff;padding:2px 6px}
+  .status{margin-top:auto;padding-top:8px;border-top:2px dashed #111;font:12px 'Space Mono',monospace;display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap}
+  .s-live{color:#1E7A3F}.s-down,.s-paywall_suspected{color:#E01B1B}.s-redirected,.s-changed{color:#9A6A00}.s-unchecked{color:#555}
+  .empty{padding:40px 0;font-family:'Space Mono',monospace}
+  @media (max-width:600px){.controls{position:static}}
+  footer{margin-top:50px;border-top:3px solid #111;padding:24px 0 50px;font:13px 'Space Mono',monospace;display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <a class="logo" href="/">BIG MIKE'S BYTES</a>
+    <span class="preview">PREVIEW · UNDER REVIEW</span>
+  </header>
+
+  <section class="hero">
+    <h1 class="disp">databytes. <span class="k">Checked.</span></h1>
+    <p>Free data sources, honestly described. Each one gets Big Mike's take, a straight answer on what's really free, and an automatic check that it still works.</p>
+    <div class="count" id="count">Loading…</div>
+  </section>
+
+  <div class="controls">
+    <label class="search"><span class="vh">Search sources</span>
+      <input id="q" type="search" placeholder="search: name, use, tag…">
+    </label>
+    <label><span class="vh">Category</span><select id="cat"><option value="">All categories</option></select></label>
+    <div class="chips" role="group" aria-label="Filter by verdict">
+      <button class="chip" data-v="recommended" aria-pressed="true">Recommended</button>
+      <button class="chip" data-v="use_with_care" aria-pressed="true">Use with care</button>
+      <button class="chip" data-v="avoid" aria-pressed="true">Avoid</button>
+    </div>
+  </div>
+
+  <main id="list"></main>
+
+  <footer>
+    <span>BIG MIKE'S BYTES · free · no ads · no trackers</span>
+    <a href="/">← back to the hub</a>
+  </footer>
+</div>
+
+<script>
+const VERDICT = {recommended:"Recommended", use_with_care:"Use with care", avoid:"Avoid"};
+const COST = {free:"Free", free_with_account:"Free with account", freemium:"Freemium", paid:"Paid"};
+const FLAG = {
+  not_fcra:"Not FCRA", opt_out_available:"Opt-out available", paywall:"Paywall", paid_upsell_nearby:"Paid upsell nearby",
+  affiliate_funnel:"Affiliate funnel", account_required:"Account required", rate_limited:"Daily limits",
+  state_use_limits:"State use limits", self_check_only:"Self-check only", privacy_sensitive:"Privacy-sensitive",
+  closing_soon:"Closing soon", shut_down:"Shut down"
+};
+const STATE = {live:"Live", down:"Down", redirected:"Redirected", paywall_suspected:"Paywall suspected", changed:"Changed", unchecked:"Not yet checked"};
+const SENSITIVE_NOTE = "These sites are not consumer reporting agencies. Their results can't legally be used for hiring, renting, credit, or insurance decisions (FCRA). Use them to reconnect, verify, or protect yourself, never to harass anyone.";
+
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const base = "/data/databytes/";
+let SRC = [], CATS = [], STAT = {};
+const on = new Set(["recommended","use_with_care","avoid"]);
+
+async function load(){
+  const get = async (f, fallback) => { try { const r = await fetch(base + f, {cache:"no-cache"}); return r.ok ? r.json() : fallback; } catch { return fallback; } };
+  [SRC, CATS, STAT] = await Promise.all([get("sources.json", []), get("categories.json", []), get("status.json", {})]);
+  const sel = document.getElementById("cat");
+  for (const c of CATS) { const o = document.createElement("option"); o.value = c.id; o.textContent = c.label; sel.append(o); }
+  render();
+}
+
+function card(s){
+  const st = STAT[s.id] || {state:"unchecked"};
+  const checked = st.checked ? "checked " + st.checked.slice(0,10) : "first check coming soon";
+  const tags = [s.coverage, COST[s.cost] || s.cost].concat(s.access?.api ? ["API"] : []).concat(s.access?.bulk ? ["Bulk download"] : []);
+  return `<article class="card ${esc(s.verdict)}">
+    <div class="top"><span class="badge b-${esc(s.verdict)}">${esc(VERDICT[s.verdict] || s.verdict)}</span>
+      ${tags.map(t => `<span class="tag">${esc(t)}</span>`).join("")}</div>
+    <h3><a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.name)} ↗</a></h3>
+    <p>${esc(s.summary)}</p>
+    <p class="gf"><b>Good for:</b> ${esc(s.good_for)}</p>
+    <div class="take"><span>Big Mike's take</span>${esc(s.mikes_take)}</div>
+    ${s.cost_notes ? `<p class="cost"><b>Where free ends:</b> ${esc(s.cost_notes)}</p>` : ""}
+    ${s.caveats?.length ? `<div class="flags">${s.caveats.map(c => `<span class="flag">${esc(FLAG[c] || c)}</span>`).join("")}</div>` : ""}
+    <div class="status"><span class="s-${esc(st.state)}">● ${esc(STATE[st.state] || st.state)}</span><span>${esc(checked)}</span></div>
+  </article>`;
+}
+
+function render(){
+  const q = document.getElementById("q").value.trim().toLowerCase();
+  const cat = document.getElementById("cat").value;
+  const hit = s => on.has(s.verdict) && (!cat || s.category === cat) &&
+    (!q || [s.name, s.summary, s.good_for, s.mikes_take, (s.tags||[]).join(" "), s.coverage].join(" ").toLowerCase().includes(q));
+  const shown = SRC.filter(hit);
+  document.getElementById("count").textContent = `${shown.length} of ${SRC.length} sources shown · ${CATS.length} categories`;
+  const html = CATS.map(c => {
+    const items = shown.filter(s => s.category === c.id);
+    if (!items.length) return "";
+    return `<section class="cat" id="${esc(c.id)}"><h2 class="disp">${esc(c.label)}</h2>
+      ${c.sensitive ? `<p class="catnote">${esc(SENSITIVE_NOTE)}</p>` : ""}
+      <div class="grid">${items.map(card).join("")}</div></section>`;
+  }).join("");
+  document.getElementById("list").innerHTML = html || `<p class="empty">Nothing matches. Try fewer words.</p>`;
+}
+
+document.getElementById("q").addEventListener("input", render);
+document.getElementById("cat").addEventListener("change", render);
+document.querySelectorAll(".chip").forEach(b => b.addEventListener("click", () => {
+  const v = b.dataset.v, p = b.getAttribute("aria-pressed") === "true";
+  b.setAttribute("aria-pressed", String(!p)); p ? on.delete(v) : on.add(v); render();
+}));
+load();
+</script>
+</body>
+</html>

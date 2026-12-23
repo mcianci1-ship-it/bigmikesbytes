@@ -1,0 +1,72 @@
+[
+  {
+    "id": "people-search",
+    "label": "People search & reverse phone",
+    "sensitive": true
+  },
+  {
+    "id": "records-gateways",
+    "label": "Public-records directories",
+    "sensitive": false
+  },
+  {
+    "id": "voter",
+    "label": "Voter records",
+    "sensitive": true
+  },
+  {
+    "id": "courts",
+    "label": "Court records",
+    "sensitive": false
+  },
+  {
+    "id": "business",
+    "label": "Business, nonprofit & power mapping",
+    "sensitive": false
+  },
+  {
+    "id": "licenses",
+    "label": "Licenses & professional registries",
+    "sensitive": false
+  },
+  {
+    "id": "political-donations",
+    "label": "Political donations",
+    "sensitive": false
+  },
+  {
+    "id": "vital-records",
+    "label": "Genealogy & vital records",
+    "sensitive": false
+  },
+  {
+    "id": "inmates",
+    "label": "Inmates & offenders",
+    "sensitive": true
+  },
+  {
+    "id": "osint",
+    "label": "Email, username & image search",
+    "sensitive": true
+  },
+  {
+    "id": "toolkits",
+    "label": "Investigator toolkits",
+    "sensitive": false
+  },
+  {
+    "id": "federal-data",
+    "label": "Federal data & FOIA",
+    "sensitive": false
+  },
+  {
+    "id": "property",
+    "label": "Property, land & home values",
+    "sensitive": false
+  },
+  {
+    "id": "telecom",
+    "label": "Cell towers & coverage",
+    "sensitive": false
+  }
+]
