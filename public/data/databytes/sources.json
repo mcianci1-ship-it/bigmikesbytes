@@ -903,7 +903,7 @@
       "account": false
     },
     "verdict": "recommended",
-    "mikes_take": "Shows the connections people-search sites can't.",
+    "mikes_take": "Shows the connections people-search sites can't. Run by a left-leaning nonprofit; read it alongside InfluenceWatch for the other side.",
     "caveats": [],
     "added": "2026-12-15",
     "reviewed": "2026-12-15"
@@ -3065,5 +3065,1647 @@
     "caveats": [],
     "added": "2026-12-15",
     "reviewed": "2026-12-15"
+  },
+  {
+    "id": "fred",
+    "name": "FRED (St. Louis Fed)",
+    "url": "https://fred.stlouisfed.org",
+    "category": "economy",
+    "tags": [
+      "from bookmarks"
+    ],
+    "coverage": "Global",
+    "summary": "Hundreds of thousands of US and international economic time series: rates, inflation, jobs, housing, money supply.",
+    "good_for": "Pulling any economic number and charting it over time.",
+    "cost": "free",
+    "cost_notes": "",
+    "access": {
+      "web": true,
+      "api": true,
+      "bulk": true,
+      "account": false
+    },
+    "api": {
+      "docs": "https://fred.stlouisfed.org/docs/api/fred/",
+      "auth": "api_key"
+    },
+    "verdict": "recommended",
+    "mikes_take": "The first stop for any economic number.",
+    "caveats": [],
+    "added": "2026-12-23",
+    "reviewed": "2026-12-23"
+  },
+  {
+    "id": "bls",
+    "name": "Bureau of Labor Statistics",
+    "url": "https://www.bls.gov",
+    "category": "economy",
+    "tags": [
+      "from bookmarks"
+    ],
+    "coverage": "US",
+    "summary": "Official US data on jobs, wages, unemployment, and prices (CPI and PPI).",
+    "good_for": "Checking wages for a job or how fast prices are rising.",
+    "cost": "free",
+    "cost_notes": "",
+    "access": {
+      "web": true,
+      "api": true,
+      "bulk": true,
+      "account": false
+    },
+    "api": {
+      "docs": "https://www.bls.gov/developers/",
+      "auth": "api_key"
+    },
+    "verdict": "recommended",
+    "mikes_take": "The official source behind the inflation and jobs headlines.",
+    "caveats": [],
+    "added": "2026-12-23",
+    "reviewed": "2026-12-23"
+  },
+  {
+    "id": "census-data",
+    "name": "US Census Bureau data",
+    "url": "https://www.census.gov",
+    "category": "economy",
+    "tags": [
+      "from bookmarks"
+    ],
+    "coverage": "US",
+    "summary": "Population, income, housing, and business counts down to the neighborhood, incl. the American Community Survey and County Business Patterns.",
+    "good_for": "Sizing up a town, a market, or a neighborhood.",
+    "cost": "free",
+    "cost_notes": "",
+    "access": {
+      "web": true,
+      "api": true,
+      "bulk": true,
+      "account": false
+    },
+    "api": {
+      "docs": "https://www.census.gov/data/developers.html",
+      "auth": "api_key"
+    },
+    "verdict": "recommended",
+    "mikes_take": "Deep, free, and down to the block group. Worth learning.",
+    "caveats": [],
+    "added": "2026-12-23",
+    "reviewed": "2026-12-23"
+  },
+  {
+    "id": "bea",
+    "name": "Bureau of Economic Analysis",
+    "url": "https://www.bea.gov",
+    "category": "economy",
+    "tags": [
+      "from bookmarks"
+    ],
+    "coverage": "US",
+    "summary": "GDP, personal income, and spending for the US, every state, county, and metro.",
+    "good_for": "Comparing how a state or county economy is growing.",
+    "cost": "free",
+    "cost_notes": "",
+    "access": {
+      "web": true,
+      "api": true,
+      "bulk": true,
+      "account": false
+    },
+    "api": {
+      "docs": "https://apps.bea.gov/api/signup/index.cfm",
+      "auth": "api_key"
+    },
+    "verdict": "recommended",
+    "mikes_take": "The source for GDP and income by place.",
+    "caveats": [],
+    "added": "2026-12-23",
+    "reviewed": "2026-12-23"
+  },
+  {
+    "id": "sec-financial-statement-datasets",
+    "name": "SEC Financial Statement Data Sets",
+    "url": "https://www.sec.gov/dera/data/financial-statement-data-sets.html",
+    "category": "economy",
+    "tags": [
+      "from bookmarks"
+    ],
+    "coverage": "US",
+    "summary": "Quarterly bulk files of the numbers from every public company's financial statements.",
+    "good_for": "Comparing company financials at scale without retyping filings.",
+    "cost": "free",
+    "cost_notes": "",
+    "access": {
+      "web": true,
+      "api": false,
+      "bulk": true,
+      "account": false
+    },
+    "verdict": "recommended",
+    "mikes_take": "Raw, official, and free. Pair with EDGAR search.",
+    "caveats": [],
+    "added": "2026-12-23",
+    "reviewed": "2026-12-23"
+  },
+  {
+    "id": "world-bank-open-data",
+    "name": "World Bank Open Data",
+    "url": "https://data.worldbank.org",
+    "category": "economy",
+    "tags": [
+      "from bookmarks"
+    ],
+    "coverage": "Global",
+    "summary": "Development and economic indicators for every country.",
+    "good_for": "Comparing countries on almost any measure.",
+    "cost": "free",
+    "cost_notes": "",
+    "access": {
+      "web": true,
+      "api": true,
+      "bulk": true,
+      "account": false
+    },
+    "api": {
+      "docs": "https://datahelpdesk.worldbank.org/knowledgebase/topics/125589",
+      "auth": "none"
+    },
+    "verdict": "recommended",
+    "mikes_take": "The standard source for country comparisons.",
+    "caveats": [],
+    "added": "2026-12-23",
+    "reviewed": "2026-12-23"
+  },
+  {
+    "id": "imf-data",
+    "name": "IMF Data",
+    "url": "https://data.imf.org",
+    "category": "economy",
+    "tags": [
+      "from bookmarks"
+    ],
+    "coverage": "Global",
+    "summary": "Global macro, trade, exchange-rate, and financial-stability data.",
+    "good_for": "Checking a country's economic vitals.",
+    "cost": "free",
+    "cost_notes": "",
+    "access": {
+      "web": true,
+      "api": false,
+      "bulk": true,
+      "account": false
+    },
+    "verdict": "recommended",
+    "mikes_take": "Heavy-duty global economics, free.",
+    "caveats": [],
+    "added": "2026-12-23",
+    "reviewed": "2026-12-23"
+  },
+  {
+    "id": "atlas-economic-complexity",
+    "name": "Atlas of Economic Complexity (Harvard)",
+    "url": "https://atlas.cid.harvard.edu",
+    "category": "economy",
+    "tags": [
+      "from bookmarks"
+    ],
+    "coverage": "Global",
+    "summary": "Interactive map of what every country makes and trades, and what it could make next.",
+    "good_for": "Understanding a country's economy at a glance.",
+    "cost": "free",
+    "cost_notes": "",
+    "access": {
+      "web": true,
+      "api": false,
+      "bulk": false,
+      "account": false
+    },
+    "verdict": "recommended",
+    "mikes_take": "One of the best data visualizations on the web.",
+    "caveats": [],
+    "added": "2026-12-23",
+    "reviewed": "2026-12-23"
+  },
+  {
+    "id": "un-comtrade",
+    "name": "UN Comtrade",
+    "url": "https://comtradeplus.un.org",
+    "category": "economy",
+    "tags": [
+      "from bookmarks"
+    ],
+    "coverage": "Global",
+    "summary": "Global trade statistics by product and country.",
+    "good_for": "Seeing who exports what to whom.",
+    "cost": "freemium",
+    "cost_notes": "Free account with download limits; premium for bulk.",
+    "access": {
+      "web": true,
+      "api": false,
+      "bulk": false,
+      "account": false
+    },
+    "verdict": "use_with_care",
+    "mikes_take": "The global trade source. Free with limits; heavy use needs a subscription.",
+    "caveats": [
+      "rate_limited"
+    ],
+    "added": "2026-12-23",
+    "reviewed": "2026-12-23"
+  },
+  {
+    "id": "redfin-data-center",
+    "name": "Redfin Data Center",
+    "url": "https://www.redfin.com/news/data-center/",
+    "category": "economy",
+    "tags": [
+      "from bookmarks"
+    ],
+    "coverage": "US",
+    "summary": "Free downloadable housing market data: sale prices, inventory, days on market, by metro, county, and zip.",
+    "good_for": "Tracking a local housing market over time.",
+    "cost": "free",
+    "cost_notes": "",
+    "access": {
+      "web": true,
+      "api": false,
+      "bulk": true,
+      "account": false
+    },
+    "verdict": "recommended",
+    "mikes_take": "Better than any single home-value estimate for seeing the trend.",
+    "caveats": [],
+    "added": "2026-12-23",
+    "reviewed": "2026-12-23"
+  },
+  {
+    "id": "us-inflation-calculator",
+    "name": "US Inflation Calculator",
+    "url": "https://www.usinflationcalculator.com",
+    "category": "economy",
+    "tags": [
+      "from bookmarks"
+    ],
+    "coverage": "US",
+    "summary": "Historical US inflation rates since 1914, plus a then-vs-now dollar calculator.",
+    "good_for": "Converting old prices into today's dollars.",
+    "cost": "free",
+    "cost_notes": "",
+    "access": {
+      "web": true,
+      "api": false,
+      "bulk": false,
+      "account": false
+    },
+    "verdict": "recommended",
+    "mikes_take": "Handy for any 'what did that cost back then' question.",
+    "caveats": [],
+    "added": "2026-12-23",
+    "reviewed": "2026-12-23"
+  },
+  {
+    "id": "warn-database",
+    "name": "WARN Database (layoff notices)",
+    "url": "https://layoffdata.com",
+    "category": "economy",
+    "tags": [
+      "from bookmarks"
+    ],
+    "coverage": "US",
+    "summary": "85K+ WARN Act layoff notices from all 50 states, standardized, searchable, and downloadable.",
+    "good_for": "Spotting layoffs at a company or in your area.",
+    "cost": "free",
+    "cost_notes": "",
+    "access": {
+      "web": true,
+      "api": false,
+      "bulk": true,
+      "account": false
+    },
+    "verdict": "recommended",
+    "mikes_take": "Great for job hunting: see who's cutting before the news does.",
+    "caveats": [],
+    "added": "2026-12-23",
+    "reviewed": "2026-12-23"
+  },
+  {
+    "id": "data-commons",
+    "name": "Google Data Commons",
+    "url": "https://datacommons.org",
+    "category": "economy",
+    "tags": [
+      "from bookmarks"
+    ],
+    "coverage": "Global",
+    "summary": "Google's merged public data with maps, charts, and APIs. It replaced Google Public Data Explorer.",
+    "good_for": "Quick comparisons of places on many public statistics at once.",
+    "cost": "free",
+    "cost_notes": "",
+    "access": {
+      "web": true,
+      "api": true,
+      "bulk": false,
+      "account": false
+    },
+    "api": {
+      "docs": "https://docs.datacommons.org/api/",
+      "auth": "api_key"
+    },
+    "verdict": "recommended",
+    "mikes_take": "Where the old Public Data Explorer now lives.",
+    "caveats": [],
+    "added": "2026-12-23",
+    "reviewed": "2026-12-23"
+  },
+  {
+    "id": "sba-open-data",
+    "name": "SBA Open Data",
+    "url": "https://data.sba.gov",
+    "category": "economy",
+    "tags": [
+      "from bookmarks"
+    ],
+    "coverage": "US",
+    "summary": "Small Business Administration data, including 7(a) and 504 loan records.",
+    "good_for": "Seeing SBA loans by lender, area, or industry.",
+    "cost": "free",
+    "cost_notes": "",
+    "access": {
+      "web": true,
+      "api": false,
+      "bulk": true,
+      "account": false
+    },
+    "verdict": "recommended",
+    "mikes_take": "Useful if you're financing a business or a building.",
+    "caveats": [],
+    "added": "2026-12-23",
+    "reviewed": "2026-12-23"
+  },
+  {
+    "id": "trading-economics",
+    "name": "Trading Economics",
+    "url": "https://tradingeconomics.com",
+    "category": "economy",
+    "tags": [
+      "from bookmarks"
+    ],
+    "coverage": "Global",
+    "summary": "Economic indicators and forecasts for 196 countries.",
+    "good_for": "A quick read on an indicator with history.",
+    "cost": "freemium",
+    "cost_notes": "",
+    "access": {
+      "web": true,
+      "api": false,
+      "bulk": false,
+      "account": false
+    },
+    "verdict": "use_with_care",
+    "mikes_take": "Convenient, but the deep data and API are paid. Go to FRED or BLS for the source.",
+    "caveats": [
+      "paywall"
+    ],
+    "added": "2026-12-23",
+    "reviewed": "2026-12-23"
+  },
+  {
+    "id": "cdc-data",
+    "name": "CDC Open Data",
+    "url": "https://data.cdc.gov",
+    "category": "health",
+    "tags": [
+      "from bookmarks"
+    ],
+    "coverage": "US",
+    "summary": "CDC datasets on disease, injuries, births, deaths, and more, with an API.",
+    "good_for": "Finding official US health numbers.",
+    "cost": "free",
+    "cost_notes": "",
+    "access": {
+      "web": true,
+      "api": true,
+      "bulk": true,
+      "account": false
+    },
+    "api": {
+      "docs": "https://dev.socrata.com/",
+      "auth": "none"
+    },
+    "verdict": "recommended",
+    "mikes_take": "The official public-health data hub.",
+    "caveats": [],
+    "added": "2026-12-23",
+    "reviewed": "2026-12-23"
+  },
+  {
+    "id": "nchs",
+    "name": "National Center for Health Statistics",
+    "url": "https://www.cdc.gov/nchs/",
+    "category": "health",
+    "tags": [
+      "from bookmarks"
+    ],
+    "coverage": "US",
+    "summary": "Official US statistics on births, deaths, life expectancy, and health conditions.",
+    "good_for": "Vital-statistics questions.",
+    "cost": "free",
+    "cost_notes": "",
+    "access": {
+      "web": true,
+      "api": false,
+      "bulk": false,
+      "account": false
+    },
+    "verdict": "recommended",
+    "mikes_take": "The source behind most US health headlines.",
+    "caveats": [],
+    "added": "2026-12-23",
+    "reviewed": "2026-12-23"
+  },
+  {
+    "id": "healthdata-gov",
+    "name": "HealthData.gov",
+    "url": "https://healthdata.gov",
+    "category": "health",
+    "tags": [
+      "from bookmarks"
+    ],
+    "coverage": "US",
+    "summary": "HHS's catalog of health datasets.",
+    "good_for": "Finding federal health datasets in one place.",
+    "cost": "free",
+    "cost_notes": "",
+    "access": {
+      "web": true,
+      "api": false,
+      "bulk": true,
+      "account": false
+    },
+    "verdict": "recommended",
+    "mikes_take": "Start here for HHS data.",
+    "caveats": [],
+    "added": "2026-12-23",
+    "reviewed": "2026-12-23"
+  },
+  {
+    "id": "americas-health-rankings",
+    "name": "America's Health Rankings",
+    "url": "https://www.americashealthrankings.org",
+    "category": "health",
+    "tags": [
+      "from bookmarks"
+    ],
+    "coverage": "US",
+    "summary": "State-by-state rankings on dozens of health measures.",
+    "good_for": "Comparing how healthy states are.",
+    "cost": "free",
+    "cost_notes": "",
+    "access": {
+      "web": true,
+      "api": false,
+      "bulk": false,
+      "account": false
+    },
+    "verdict": "recommended",
+    "mikes_take": "Clear and well-sourced.",
+    "caveats": [],
+    "added": "2026-12-23",
+    "reviewed": "2026-12-23"
+  },
+  {
+    "id": "seer-explorer",
+    "name": "SEER*Explorer (cancer statistics)",
+    "url": "https://seer.cancer.gov/statistics-network/explorer/",
+    "category": "health",
+    "tags": [
+      "from bookmarks"
+    ],
+    "coverage": "US",
+    "summary": "National Cancer Institute cancer incidence, survival, and mortality statistics.",
+    "good_for": "Looking up cancer statistics by type.",
+    "cost": "free",
+    "cost_notes": "",
+    "access": {
+      "web": true,
+      "api": false,
+      "bulk": false,
+      "account": false
+    },
+    "verdict": "recommended",
+    "mikes_take": "The authoritative source for US cancer numbers.",
+    "caveats": [],
+    "added": "2026-12-23",
+    "reviewed": "2026-12-23"
+  },
+  {
+    "id": "drugs-fda",
+    "name": "Drugs@FDA data files",
+    "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/drugsfda-data-files",
+    "category": "health",
+    "tags": [
+      "from bookmarks"
+    ],
+    "coverage": "US",
+    "summary": "Downloadable data on FDA-approved drugs: products, applications, approvals.",
+    "good_for": "Checking a drug's approval history.",
+    "cost": "free",
+    "cost_notes": "",
+    "access": {
+      "web": true,
+      "api": false,
+      "bulk": true,
+      "account": false
+    },
+    "verdict": "recommended",
+    "mikes_take": "Official, free, and downloadable.",
+    "caveats": [],
+    "added": "2026-12-23",
+    "reviewed": "2026-12-23"
+  },
+  {
+    "id": "clinicaltrials-gov",
+    "name": "ClinicalTrials.gov",
+    "url": "https://clinicaltrials.gov",
+    "category": "health",
+    "tags": [
+      "from bookmarks"
+    ],
+    "coverage": "Global",
+    "summary": "Registry of clinical studies worldwide, with status, sites, and results.",
+    "good_for": "Finding trials for a condition near you.",
+    "cost": "free",
+    "cost_notes": "",
+    "access": {
+      "web": true,
+      "api": true,
+      "bulk": true,
+      "account": false
+    },
+    "api": {
+      "docs": "https://clinicaltrials.gov/data-api/api",
+      "auth": "none"
+    },
+    "verdict": "recommended",
+    "mikes_take": "The official trial registry. Old 'ct2' links have moved to the new site.",
+    "caveats": [],
+    "added": "2026-12-23",
+    "reviewed": "2026-12-23"
+  },
+  {
+    "id": "who-data",
+    "name": "WHO data",
+    "url": "https://data.who.int",
+    "category": "health",
+    "tags": [
+      "from bookmarks"
+    ],
+    "coverage": "Global",
+    "summary": "World Health Organization global health statistics by country.",
+    "good_for": "Comparing health across countries.",
+    "cost": "free",
+    "cost_notes": "",
+    "access": {
+      "web": true,
+      "api": false,
+      "bulk": false,
+      "account": false
+    },
+    "verdict": "recommended",
+    "mikes_take": "The global health reference.",
+    "caveats": [],
+    "added": "2026-12-23",
+    "reviewed": "2026-12-23"
+  },
+  {
+    "id": "fbi-crime-data-explorer",
+    "name": "FBI Crime Data Explorer",
+    "url": "https://cde.ucr.cjis.gov",
+    "category": "safety",
+    "tags": [
+      "from bookmarks"
+    ],
+    "coverage": "US",
+    "summary": "National crime statistics from the FBI's reporting program, by agency, state, and offense.",
+    "good_for": "Checking crime trends for a town or state.",
+    "cost": "free",
+    "cost_notes": "",
+    "access": {
+      "web": true,
+      "api": false,
+      "bulk": false,
+      "account": false
+    },
+    "verdict": "recommended",
+    "mikes_take": "Replaced the old UCR Data Tool, which is gone.",
+    "caveats": [],
+    "added": "2026-12-23",
+    "reviewed": "2026-12-23"
+  },
+  {
+    "id": "bjs-data",
+    "name": "Bureau of Justice Statistics data",
+    "url": "https://bjs.ojp.gov/data/data-collections/search",
+    "category": "safety",
+    "tags": [
+      "from bookmarks"
+    ],
+    "coverage": "US",
+    "summary": "Federal data on crime victims, courts, corrections, and policing.",
+    "good_for": "Research on the justice system.",
+    "cost": "free",
+    "cost_notes": "",
+    "access": {
+      "web": true,
+      "api": false,
+      "bulk": false,
+      "account": false
+    },
+    "verdict": "recommended",
+    "mikes_take": "The federal justice-stats source.",
+    "caveats": [],
+    "added": "2026-12-23",
+    "reviewed": "2026-12-23"
+  },
+  {
+    "id": "nacjd",
+    "name": "National Archive of Criminal Justice Data (ICPSR)",
+    "url": "https://www.icpsr.umich.edu/web/pages/NACJD/index.html",
+    "category": "safety",
+    "tags": [
+      "from bookmarks"
+    ],
+    "coverage": "US",
+    "summary": "Archive of criminal-justice research datasets.",
+    "good_for": "Deep research on crime and justice.",
+    "cost": "free_with_account",
+    "cost_notes": "",
+    "access": {
+      "web": true,
+      "api": false,
+      "bulk": false,
+      "account": true
+    },
+    "verdict": "recommended",
+    "mikes_take": "Researcher-grade data. Some files need a free account.",
+    "caveats": [
+      "account_required"
+    ],
+    "added": "2026-12-23",
+    "reviewed": "2026-12-23"
+  },
+  {
+    "id": "namus",
+    "name": "NamUs",
+    "url": "https://www.namus.gov",
+    "category": "safety",
+    "tags": [
+      "from bookmarks"
+    ],
+    "coverage": "US",
+    "summary": "National database of missing, unidentified, and unclaimed person cases.",
+    "good_for": "Searching missing and unidentified person cases.",
+    "cost": "free",
+    "cost_notes": "",
+    "access": {
+      "web": true,
+      "api": false,
+      "bulk": false,
+      "account": false
+    },
+    "verdict": "recommended",
+    "mikes_take": "Free and official. Handle with care; these are real families.",
+    "caveats": [
+      "privacy_sensitive"
+    ],
+    "added": "2026-12-23",
+    "reviewed": "2026-12-23"
+  },
+  {
+    "id": "nicb-vincheck",
+    "name": "NICB VINCheck",
+    "url": "https://www.nicb.org/vincheck",
+    "category": "safety",
+    "tags": [
+      "from bookmarks"
+    ],
+    "coverage": "US",
+    "summary": "Free check for whether a vehicle was reported stolen or declared a total loss.",
+    "good_for": "Checking a used car before you buy.",
+    "cost": "free",
+    "cost_notes": "A few free checks per day.",
+    "access": {
+      "web": true,
+      "api": false,
+      "bulk": false,
+      "account": false
+    },
+    "verdict": "recommended",
+    "mikes_take": "Run any used car's VIN here before you buy.",
+    "caveats": [
+      "rate_limited"
+    ],
+    "added": "2026-12-23",
+    "reviewed": "2026-12-23"
+  },
+  {
+    "id": "ai-incident-database",
+    "name": "AI Incident Database",
+    "url": "https://incidentdatabase.ai",
+    "category": "safety",
+    "tags": [
+      "from bookmarks"
+    ],
+    "coverage": "Global",
+    "summary": "Catalog of real-world harms and near-misses caused by AI systems.",
+    "good_for": "Researching what can go wrong with AI.",
+    "cost": "free",
+    "cost_notes": "",
+    "access": {
+      "web": true,
+      "api": false,
+      "bulk": false,
+      "account": false
+    },
+    "verdict": "recommended",
+    "mikes_take": "Well kept and growing fast.",
+    "caveats": [],
+    "added": "2026-12-23",
+    "reviewed": "2026-12-23"
+  },
+  {
+    "id": "ncei",
+    "name": "NOAA NCEI climate data",
+    "url": "https://www.ncei.noaa.gov",
+    "category": "weather-geo",
+    "tags": [
+      "from bookmarks"
+    ],
+    "coverage": "US",
+    "summary": "NOAA's archive of weather and climate records, including historical station data.",
+    "good_for": "Pulling official past weather for a date and place.",
+    "cost": "free",
+    "cost_notes": "",
+    "access": {
+      "web": true,
+      "api": false,
+      "bulk": true,
+      "account": false
+    },
+    "verdict": "recommended",
+    "mikes_take": "The official weather record.",
+    "caveats": [],
+    "added": "2026-12-23",
+    "reviewed": "2026-12-23"
+  },
+  {
+    "id": "weather-gov-past",
+    "name": "NWS past weather finder",
+    "url": "https://www.weather.gov/help-past-weather",
+    "category": "weather-geo",
+    "tags": [
+      "from bookmarks"
+    ],
+    "coverage": "US",
+    "summary": "National Weather Service guide to finding past weather fast.",
+    "good_for": "Answering 'what was the weather that day?'",
+    "cost": "free",
+    "cost_notes": "",
+    "access": {
+      "web": true,
+      "api": false,
+      "bulk": false,
+      "account": false
+    },
+    "verdict": "recommended",
+    "mikes_take": "Quickest route to a past date's weather.",
+    "caveats": [],
+    "added": "2026-12-23",
+    "reviewed": "2026-12-23"
+  },
+  {
+    "id": "weatherbase",
+    "name": "Weatherbase",
+    "url": "https://www.weatherbase.com",
+    "category": "weather-geo",
+    "tags": [
+      "from bookmarks"
+    ],
+    "coverage": "Global",
+    "summary": "Monthly climate averages for thousands of cities worldwide.",
+    "good_for": "Planning a trip or a move by climate.",
+    "cost": "free",
+    "cost_notes": "",
+    "access": {
+      "web": true,
+      "api": false,
+      "bulk": false,
+      "account": false
+    },
+    "verdict": "recommended",
+    "mikes_take": "Simple and handy for travel.",
+    "caveats": [],
+    "added": "2026-12-23",
+    "reviewed": "2026-12-23"
+  },
+  {
+    "id": "undata",
+    "name": "UNdata",
+    "url": "https://data.un.org",
+    "category": "global-dev",
+    "tags": [
+      "from bookmarks"
+    ],
+    "coverage": "Global",
+    "summary": "United Nations statistics in one searchable place.",
+    "good_for": "Global statistics from UN agencies.",
+    "cost": "free",
+    "cost_notes": "",
+    "access": {
+      "web": true,
+      "api": false,
+      "bulk": false,
+      "account": false
+    },
+    "verdict": "recommended",
+    "mikes_take": "One search across UN statistics.",
+    "caveats": [],
+    "added": "2026-12-23",
+    "reviewed": "2026-12-23"
+  },
+  {
+    "id": "unicef-data",
+    "name": "UNICEF Data",
+    "url": "https://data.unicef.org",
+    "category": "global-dev",
+    "tags": [
+      "from bookmarks"
+    ],
+    "coverage": "Global",
+    "summary": "Data on children: education, health, nutrition, protection.",
+    "good_for": "Child-welfare statistics by country.",
+    "cost": "free",
+    "cost_notes": "",
+    "access": {
+      "web": true,
+      "api": false,
+      "bulk": false,
+      "account": false
+    },
+    "verdict": "recommended",
+    "mikes_take": "The go-to for data on children.",
+    "caveats": [],
+    "added": "2026-12-23",
+    "reviewed": "2026-12-23"
+  },
+  {
+    "id": "undp-hdr",
+    "name": "UNDP Human Development Data Center",
+    "url": "https://hdr.undp.org/data-center",
+    "category": "global-dev",
+    "tags": [
+      "from bookmarks"
+    ],
+    "coverage": "Global",
+    "summary": "Human Development Index and related indicators.",
+    "good_for": "Comparing quality of life across countries.",
+    "cost": "free",
+    "cost_notes": "",
+    "access": {
+      "web": true,
+      "api": false,
+      "bulk": true,
+      "account": false
+    },
+    "verdict": "recommended",
+    "mikes_take": "The HDI source.",
+    "caveats": [],
+    "added": "2026-12-23",
+    "reviewed": "2026-12-23"
+  },
+  {
+    "id": "gapminder",
+    "name": "Gapminder data",
+    "url": "https://www.gapminder.org/data/",
+    "category": "global-dev",
+    "tags": [
+      "from bookmarks"
+    ],
+    "coverage": "Global",
+    "summary": "Long-run global data on health, wealth, and population, made easy to explore.",
+    "good_for": "Seeing how the world has changed over centuries.",
+    "cost": "free",
+    "cost_notes": "",
+    "access": {
+      "web": true,
+      "api": false,
+      "bulk": true,
+      "account": false
+    },
+    "verdict": "recommended",
+    "mikes_take": "Makes global data genuinely fun.",
+    "caveats": [],
+    "added": "2026-12-23",
+    "reviewed": "2026-12-23"
+  },
+  {
+    "id": "ucdp",
+    "name": "Uppsala Conflict Data Program",
+    "url": "https://ucdp.uu.se",
+    "category": "global-dev",
+    "tags": [
+      "from bookmarks"
+    ],
+    "coverage": "Global",
+    "summary": "The leading open dataset on armed conflicts and fatalities since 1946.",
+    "good_for": "Researching wars and conflict trends.",
+    "cost": "free",
+    "cost_notes": "",
+    "access": {
+      "web": true,
+      "api": false,
+      "bulk": true,
+      "account": false
+    },
+    "verdict": "recommended",
+    "mikes_take": "Researcher-grade conflict data.",
+    "caveats": [],
+    "added": "2026-12-23",
+    "reviewed": "2026-12-23"
+  },
+  {
+    "id": "data-europa",
+    "name": "data.europa.eu",
+    "url": "https://data.europa.eu",
+    "category": "global-dev",
+    "tags": [
+      "from bookmarks"
+    ],
+    "coverage": "Global",
+    "summary": "The EU's official open-data portal.",
+    "good_for": "Finding European government data.",
+    "cost": "free",
+    "cost_notes": "",
+    "access": {
+      "web": true,
+      "api": false,
+      "bulk": true,
+      "account": false
+    },
+    "verdict": "recommended",
+    "mikes_take": "One door to European open data.",
+    "caveats": [],
+    "added": "2026-12-23",
+    "reviewed": "2026-12-23"
+  },
+  {
+    "id": "statistics-denmark",
+    "name": "Statistics Denmark",
+    "url": "https://www.dst.dk/en",
+    "category": "global-dev",
+    "tags": [
+      "from bookmarks"
+    ],
+    "coverage": "Global",
+    "summary": "Denmark's national statistics, with a free StatBank API.",
+    "good_for": "A model national statistics office.",
+    "cost": "free",
+    "cost_notes": "",
+    "access": {
+      "web": true,
+      "api": true,
+      "bulk": false,
+      "account": false
+    },
+    "api": {
+      "docs": "https://www.dst.dk/en/Statistik/brug-statistikken/muligheder-i-statistikbanken/api",
+      "auth": "none"
+    },
+    "verdict": "recommended",
+    "mikes_take": "Exceptionally open and easy to use.",
+    "caveats": [],
+    "added": "2026-12-23",
+    "reviewed": "2026-12-23"
+  },
+  {
+    "id": "unodc-data",
+    "name": "UNODC data",
+    "url": "https://www.unodc.org/unodc/en/data-and-analysis/",
+    "category": "global-dev",
+    "tags": [
+      "from bookmarks"
+    ],
+    "coverage": "Global",
+    "summary": "UN data on drugs, crime, and trafficking worldwide.",
+    "good_for": "Global drug and crime statistics.",
+    "cost": "free",
+    "cost_notes": "",
+    "access": {
+      "web": true,
+      "api": false,
+      "bulk": false,
+      "account": false
+    },
+    "verdict": "recommended",
+    "mikes_take": "The global drugs-and-crime source.",
+    "caveats": [],
+    "added": "2026-12-23",
+    "reviewed": "2026-12-23"
+  },
+  {
+    "id": "the-numbers",
+    "name": "The Numbers",
+    "url": "https://www.the-numbers.com",
+    "category": "entertainment",
+    "tags": [
+      "from bookmarks"
+    ],
+    "coverage": "Global",
+    "summary": "Box office, budgets, and home-video data for movies.",
+    "good_for": "Checking how a movie performed.",
+    "cost": "free",
+    "cost_notes": "",
+    "access": {
+      "web": true,
+      "api": false,
+      "bulk": false,
+      "account": false
+    },
+    "verdict": "recommended",
+    "mikes_take": "The free box-office reference.",
+    "caveats": [],
+    "added": "2026-12-23",
+    "reviewed": "2026-12-23"
+  },
+  {
+    "id": "bfi-industry-data",
+    "name": "BFI industry data",
+    "url": "https://www.bfi.org.uk/industry-data-insights",
+    "category": "entertainment",
+    "tags": [
+      "from bookmarks"
+    ],
+    "coverage": "Global",
+    "summary": "UK film industry statistics: box office, production, audiences.",
+    "good_for": "UK film market research.",
+    "cost": "free",
+    "cost_notes": "",
+    "access": {
+      "web": true,
+      "api": false,
+      "bulk": false,
+      "account": false
+    },
+    "verdict": "recommended",
+    "mikes_take": "Solid official UK numbers.",
+    "caveats": [],
+    "added": "2026-12-23",
+    "reviewed": "2026-12-23"
+  },
+  {
+    "id": "internet-archive-tv-news",
+    "name": "Internet Archive TV News",
+    "url": "https://archive.org/details/tvarchive",
+    "category": "entertainment",
+    "tags": [
+      "from bookmarks"
+    ],
+    "coverage": "US",
+    "summary": "Searchable captions from years of US TV news broadcasts.",
+    "good_for": "Finding what TV news said about something, and when.",
+    "cost": "free",
+    "cost_notes": "",
+    "access": {
+      "web": true,
+      "api": false,
+      "bulk": false,
+      "account": false
+    },
+    "verdict": "recommended",
+    "mikes_take": "Remarkable and under-used.",
+    "caveats": [],
+    "added": "2026-12-23",
+    "reviewed": "2026-12-23"
+  },
+  {
+    "id": "c-span-video",
+    "name": "C-SPAN video library",
+    "url": "https://www.c-span.org",
+    "category": "entertainment",
+    "tags": [
+      "from bookmarks"
+    ],
+    "coverage": "US",
+    "summary": "Archive of C-SPAN programming: Congress, hearings, events.",
+    "good_for": "Finding the video of a hearing or speech.",
+    "cost": "free",
+    "cost_notes": "",
+    "access": {
+      "web": true,
+      "api": false,
+      "bulk": false,
+      "account": false
+    },
+    "verdict": "recommended",
+    "mikes_take": "Primary-source video of government in action.",
+    "caveats": [],
+    "added": "2026-12-23",
+    "reviewed": "2026-12-23"
+  },
+  {
+    "id": "nara-aad",
+    "name": "NARA Access to Archival Databases",
+    "url": "https://aad.archives.gov/aad/",
+    "category": "archives",
+    "tags": [
+      "from bookmarks"
+    ],
+    "coverage": "US",
+    "summary": "Searchable records from National Archives databases, incl. WWII enlistment and death files.",
+    "good_for": "Looking up a person in historical federal records.",
+    "cost": "free",
+    "cost_notes": "",
+    "access": {
+      "web": true,
+      "api": false,
+      "bulk": false,
+      "account": false
+    },
+    "verdict": "recommended",
+    "mikes_take": "A sleeper for genealogy and history research.",
+    "caveats": [],
+    "added": "2026-12-23",
+    "reviewed": "2026-12-23"
+  },
+  {
+    "id": "national-archives",
+    "name": "National Archives",
+    "url": "https://www.archives.gov",
+    "category": "archives",
+    "tags": [
+      "from bookmarks"
+    ],
+    "coverage": "US",
+    "summary": "The US National Archives: records, research guides, catalog.",
+    "good_for": "Starting any federal records research.",
+    "cost": "free",
+    "cost_notes": "",
+    "access": {
+      "web": true,
+      "api": false,
+      "bulk": false,
+      "account": false
+    },
+    "verdict": "recommended",
+    "mikes_take": "The front door to federal history.",
+    "caveats": [],
+    "added": "2026-12-23",
+    "reviewed": "2026-12-23"
+  },
+  {
+    "id": "vetrecs",
+    "name": "Veteran service records request (NARA)",
+    "url": "https://vetrecs.archives.gov",
+    "category": "archives",
+    "tags": [
+      "from bookmarks"
+    ],
+    "coverage": "US",
+    "summary": "Official online request for military service records.",
+    "good_for": "Getting a veteran's service file.",
+    "cost": "free",
+    "cost_notes": "",
+    "access": {
+      "web": true,
+      "api": false,
+      "bulk": false,
+      "account": false
+    },
+    "verdict": "recommended",
+    "mikes_take": "Free for veterans and next of kin.",
+    "caveats": [],
+    "added": "2026-12-23",
+    "reviewed": "2026-12-23"
+  },
+  {
+    "id": "library-of-congress",
+    "name": "Library of Congress",
+    "url": "https://www.loc.gov",
+    "category": "archives",
+    "tags": [
+      "from bookmarks"
+    ],
+    "coverage": "US",
+    "summary": "Digitized collections, research guides, and an API.",
+    "good_for": "Historic photos, maps, papers, and guides.",
+    "cost": "free",
+    "cost_notes": "",
+    "access": {
+      "web": true,
+      "api": true,
+      "bulk": false,
+      "account": false
+    },
+    "api": {
+      "docs": "https://www.loc.gov/apis/",
+      "auth": "none"
+    },
+    "verdict": "recommended",
+    "mikes_take": "Bottomless and free.",
+    "caveats": [],
+    "added": "2026-12-23",
+    "reviewed": "2026-12-23"
+  },
+  {
+    "id": "ct-state-library-databases",
+    "name": "CT State Library databases (with library card)",
+    "url": "https://libguides.ctstatelibrary.org/az.php",
+    "category": "archives",
+    "tags": [
+      "Connecticut",
+      "from bookmarks"
+    ],
+    "coverage": "CT",
+    "summary": "A-Z list of databases from the Connecticut State Library; many work remotely with a free CT State Library card, incl. Fold3 military records, O'Reilly, and EBSCO.",
+    "good_for": "Using paid research databases for free.",
+    "cost": "free_with_account",
+    "cost_notes": "",
+    "access": {
+      "web": true,
+      "api": false,
+      "bulk": false,
+      "account": true
+    },
+    "verdict": "recommended",
+    "mikes_take": "A hidden gem: premium databases free with a CT library card.",
+    "caveats": [
+      "account_required"
+    ],
+    "added": "2026-12-23",
+    "reviewed": "2026-12-23"
+  },
+  {
+    "id": "researchit-ct",
+    "name": "researchIT CT",
+    "url": "https://researchitct.org",
+    "category": "archives",
+    "tags": [
+      "Connecticut",
+      "from bookmarks"
+    ],
+    "coverage": "CT",
+    "summary": "Statewide research databases free to anyone with a Connecticut public library card.",
+    "good_for": "Reading articles, business data, and reference sources behind paywalls.",
+    "cost": "free_with_account",
+    "cost_notes": "",
+    "access": {
+      "web": true,
+      "api": false,
+      "bulk": false,
+      "account": true
+    },
+    "verdict": "recommended",
+    "mikes_take": "Every CT resident should know this exists.",
+    "caveats": [
+      "account_required"
+    ],
+    "added": "2026-12-23",
+    "reviewed": "2026-12-23"
+  },
+  {
+    "id": "ct-state-archives",
+    "name": "Connecticut State Archives",
+    "url": "https://ctstatelibrary.org/state-archives/",
+    "category": "archives",
+    "tags": [
+      "Connecticut",
+      "from bookmarks"
+    ],
+    "coverage": "CT",
+    "summary": "Connecticut government records and finding aids.",
+    "good_for": "Researching Connecticut history and records.",
+    "cost": "free",
+    "cost_notes": "",
+    "access": {
+      "web": true,
+      "api": false,
+      "bulk": false,
+      "account": false
+    },
+    "verdict": "recommended",
+    "mikes_take": "Official CT history, free.",
+    "caveats": [],
+    "added": "2026-12-23",
+    "reviewed": "2026-12-23"
+  },
+  {
+    "id": "ct-open-data",
+    "name": "Connecticut Open Data",
+    "url": "https://data.ct.gov",
+    "category": "federal-data",
+    "tags": [
+      "Connecticut",
+      "from bookmarks"
+    ],
+    "coverage": "CT",
+    "summary": "Connecticut's official open-data portal: real estate sales, budgets, licenses, health, and more, with an API.",
+    "good_for": "Finding Connecticut state datasets.",
+    "cost": "free",
+    "cost_notes": "",
+    "access": {
+      "web": true,
+      "api": true,
+      "bulk": true,
+      "account": false
+    },
+    "api": {
+      "docs": "https://dev.socrata.com/",
+      "auth": "none"
+    },
+    "verdict": "recommended",
+    "mikes_take": "Home of the CT real estate sales data. A great local resource.",
+    "caveats": [],
+    "added": "2026-12-23",
+    "reviewed": "2026-12-23"
+  },
+  {
+    "id": "ctdata-housing",
+    "name": "CTData Connecticut Housing Portal",
+    "url": "https://housing.ctdata.org",
+    "category": "property",
+    "tags": [
+      "Connecticut",
+      "from bookmarks"
+    ],
+    "coverage": "CT",
+    "summary": "Town-by-town Connecticut housing data, incl. estimated residential tax burden.",
+    "good_for": "Comparing CT towns on housing costs and taxes.",
+    "cost": "free",
+    "cost_notes": "",
+    "access": {
+      "web": true,
+      "api": false,
+      "bulk": false,
+      "account": false
+    },
+    "verdict": "recommended",
+    "mikes_take": "Useful for picking a CT town.",
+    "caveats": [],
+    "added": "2026-12-23",
+    "reviewed": "2026-12-23"
+  },
+  {
+    "id": "ctdata-business-formation",
+    "name": "CTData business formation patterns",
+    "url": "http://ctbusiness.ctdata.org",
+    "category": "business",
+    "tags": [
+      "Connecticut",
+      "from bookmarks"
+    ],
+    "coverage": "CT",
+    "summary": "Connecticut business registration trends from 1980 to May 2021.",
+    "good_for": "Historical CT business starts and stops.",
+    "cost": "free",
+    "cost_notes": "",
+    "access": {
+      "web": true,
+      "api": false,
+      "bulk": false,
+      "account": false
+    },
+    "verdict": "use_with_care",
+    "mikes_take": "Good history, but it stops at May 2021. Use CT Business Records for anything current.",
+    "caveats": [],
+    "added": "2026-12-23",
+    "reviewed": "2026-12-23"
+  },
+  {
+    "id": "land-matrix",
+    "name": "Land Matrix",
+    "url": "https://landmatrix.org",
+    "category": "property",
+    "tags": [
+      "from bookmarks"
+    ],
+    "coverage": "Global",
+    "summary": "Open database of large-scale land deals worldwide: who's buying, where, and for what.",
+    "good_for": "Researching big land acquisitions.",
+    "cost": "free",
+    "cost_notes": "",
+    "access": {
+      "web": true,
+      "api": false,
+      "bulk": true,
+      "account": false
+    },
+    "verdict": "recommended",
+    "mikes_take": "Fits the land-investing side: see who's buying big tracts and where.",
+    "caveats": [],
+    "added": "2026-12-23",
+    "reviewed": "2026-12-23"
+  },
+  {
+    "id": "influencewatch",
+    "name": "InfluenceWatch",
+    "url": "https://www.influencewatch.org",
+    "category": "business",
+    "tags": [
+      "power mapping",
+      "from bookmarks"
+    ],
+    "coverage": "US",
+    "summary": "Profiles of activist groups, funders, and the people behind them.",
+    "good_for": "Seeing who funds and runs advocacy organizations.",
+    "cost": "free",
+    "cost_notes": "",
+    "access": {
+      "web": true,
+      "api": false,
+      "bulk": false,
+      "account": false
+    },
+    "verdict": "recommended",
+    "mikes_take": "Run by a conservative-leaning nonprofit; read it alongside LittleSis for the other side.",
+    "caveats": [],
+    "added": "2026-12-23",
+    "reviewed": "2026-12-23"
+  },
+  {
+    "id": "thomasnet",
+    "name": "Thomasnet",
+    "url": "https://www.thomasnet.com",
+    "category": "business",
+    "tags": [
+      "from bookmarks"
+    ],
+    "coverage": "US",
+    "summary": "Directory of North American manufacturers and industrial suppliers.",
+    "good_for": "Finding who makes a part or product.",
+    "cost": "free",
+    "cost_notes": "",
+    "access": {
+      "web": true,
+      "api": false,
+      "bulk": false,
+      "account": false
+    },
+    "verdict": "recommended",
+    "mikes_take": "The classic supplier finder, free to search.",
+    "caveats": [],
+    "added": "2026-12-23",
+    "reviewed": "2026-12-23"
+  },
+  {
+    "id": "findlaw-caselaw",
+    "name": "FindLaw Caselaw",
+    "url": "https://caselaw.findlaw.com",
+    "category": "courts",
+    "tags": [
+      "from bookmarks"
+    ],
+    "coverage": "US",
+    "summary": "Free search of US federal and state case law and codes.",
+    "good_for": "Reading a court opinion or statute.",
+    "cost": "free",
+    "cost_notes": "",
+    "access": {
+      "web": true,
+      "api": false,
+      "bulk": false,
+      "account": false
+    },
+    "verdict": "recommended",
+    "mikes_take": "A friendly free caselaw search.",
+    "caveats": [],
+    "added": "2026-12-23",
+    "reviewed": "2026-12-23"
+  },
+  {
+    "id": "pew-research",
+    "name": "Pew Research Center",
+    "url": "https://www.pewresearch.org",
+    "category": "political-donations",
+    "tags": [
+      "from bookmarks"
+    ],
+    "coverage": "US",
+    "summary": "Nonpartisan survey research on politics, religion, technology, and society; datasets downloadable.",
+    "good_for": "Finding solid survey numbers on public opinion.",
+    "cost": "free_with_account",
+    "cost_notes": "",
+    "access": {
+      "web": true,
+      "api": false,
+      "bulk": true,
+      "account": false
+    },
+    "verdict": "recommended",
+    "mikes_take": "Nonpartisan and careful. Datasets are free with an account.",
+    "caveats": [],
+    "added": "2026-12-23",
+    "reviewed": "2026-12-23"
+  },
+  {
+    "id": "roper-center",
+    "name": "Roper Center for Public Opinion Research",
+    "url": "https://ropercenter.cornell.edu",
+    "category": "political-donations",
+    "tags": [
+      "from bookmarks"
+    ],
+    "coverage": "US",
+    "summary": "The largest archive of public-opinion polls, going back decades.",
+    "good_for": "Historical polling on almost any topic.",
+    "cost": "freemium",
+    "cost_notes": "",
+    "access": {
+      "web": true,
+      "api": false,
+      "bulk": false,
+      "account": false
+    },
+    "verdict": "use_with_care",
+    "mikes_take": "Some topline results are free; full datasets need a membership.",
+    "caveats": [
+      "paywall"
+    ],
+    "added": "2026-12-23",
+    "reviewed": "2026-12-23"
+  },
+  {
+    "id": "aws-open-data",
+    "name": "Registry of Open Data on AWS",
+    "url": "https://registry.opendata.aws",
+    "category": "meta-catalogs",
+    "tags": [
+      "from bookmarks"
+    ],
+    "coverage": "Global",
+    "summary": "Catalog of large public datasets hosted free on Amazon's cloud.",
+    "good_for": "Finding big datasets for a project.",
+    "cost": "free",
+    "cost_notes": "",
+    "access": {
+      "web": true,
+      "api": false,
+      "bulk": true,
+      "account": false
+    },
+    "verdict": "recommended",
+    "mikes_take": "Huge, free datasets ready to use.",
+    "caveats": [],
+    "added": "2026-12-23",
+    "reviewed": "2026-12-23"
+  },
+  {
+    "id": "r-datasets",
+    "name": "r/datasets",
+    "url": "https://www.reddit.com/r/datasets/",
+    "category": "meta-catalogs",
+    "tags": [
+      "from bookmarks"
+    ],
+    "coverage": "Global",
+    "summary": "Reddit community where people share and request datasets.",
+    "good_for": "Asking where to find a dataset.",
+    "cost": "free",
+    "cost_notes": "",
+    "access": {
+      "web": true,
+      "api": false,
+      "bulk": false,
+      "account": false
+    },
+    "verdict": "use_with_care",
+    "mikes_take": "Good for odd requests; quality varies.",
+    "caveats": [],
+    "added": "2026-12-23",
+    "reviewed": "2026-12-23"
+  },
+  {
+    "id": "open-data-network",
+    "name": "Open Data Network",
+    "url": "https://www.opendatanetwork.com",
+    "category": "meta-catalogs",
+    "tags": [
+      "from bookmarks"
+    ],
+    "coverage": "US",
+    "summary": "Search across government open-data portals with ready-made comparisons.",
+    "good_for": "Quick local comparisons from city and state portals.",
+    "cost": "free",
+    "cost_notes": "",
+    "access": {
+      "web": true,
+      "api": false,
+      "bulk": false,
+      "account": false
+    },
+    "verdict": "use_with_care",
+    "mikes_take": "Still works, but feels unmaintained.",
+    "caveats": [],
+    "added": "2026-12-23",
+    "reviewed": "2026-12-23"
   }
 ]
