@@ -27,7 +27,7 @@ review, a verdict, or a note Mike wrote.
 | `cost_notes` | no | Where the free part ends |
 | `access` | yes | `web`, `api`, `bulk`, `account`: true/false |
 | `api` | if api | `docs` link and `auth` (`none`, `api_key`, `token`, `oauth`) |
-| `verdict` | yes | `recommended` · `use_with_care` · `avoid` |
+| `verdict` | yes | `recommended` · `use_with_care` · `avoid` · `unreviewed` (came from the Field Guide, no verdict from Mike yet) |
 | `mikes_take` | yes | Big Mike's honest one-liner |
 | `caveats` | no | Flags from the list below |
 | `added` | yes | Date it joined the list (YYYY-MM-DD) |
@@ -48,6 +48,7 @@ review, a verdict, or a note Mike wrote.
 | `privacy_sensitive` | Privacy-sensitive | Data origin or jurisdiction raises privacy concerns |
 | `closing_soon` | Closing soon | Announced shutdown |
 | `shut_down` | Shut down | Gone; kept so people know |
+| `noncommercial` | Non-commercial only | Free terms bar commercial use |
 
 Categories marked `"sensitive": true` show an FCRA and ethics note on the site.
 
@@ -71,3 +72,30 @@ Keyed by listing `id`:
 
 `state` is one of: `live` · `down` · `redirected` · `paywall_suspected` · `changed` · `unchecked`.
 A listing with no entry shows as "Not yet checked."
+
+## Fields added for the three doors and the Field Guide (Dec 23, 2026)
+
+| Field | Set by | Meaning |
+|---|---|---|
+| `sections` | import script | Which doors show the entry: `data` (every entry), `music`, `finance`, `civic`. Civic is a shelf for now; it becomes a door at 60 recommended entries. |
+| `origin` | import script | Where the entry came from: `bookmark` (Mike's own picks) or `field-guide`. |
+| `in_field_guide` | import script | `true` if the entry is currently on the Field Guide. |
+| `focus` | Field Guide | The API hunt's focus tags, lower case: `investing`, `home buying`, `campaign finance`, `music`… |
+| `api_level` / `files_level` | Field Guide | `yes` · `partial` · `no`, from the Field Guide's API and Files marks. |
+| `access_note` | Field Guide | The Field Guide's note on keys, limits and licences. |
+| `fg_status` / `fg_status_note` | Field Guide | `active` · `check_failed` · `unavailable`, and the reason when unavailable. |
+| `fg_domain` | Field Guide | The Field Guide domain it was listed under. |
+| `fg_url` | Field Guide | The Field Guide's link when it differs from ours (often the API docs page). |
+| `first_seen` | Field Guide | Date the Field Guide first logged it, when the update log names it. |
+
+### Re-importing the Field Guide
+
+The Field Guide keeps running and growing. To bring its latest finds in:
+
+1. Export the Field Guide artifact as Markdown.
+2. Run `python3 tools/import_field_guide.py path/to/export.md`.
+3. Commit the two changed files in `public/data/databytes/`.
+
+The import never deletes, never adds the same source twice, and never overwrites an entry Mike has reviewed.
+Field Guide facts (access notes, API marks, status) refresh on every entry. The summary, name and category refresh only while an entry is still `unreviewed`.
+When a re-import shows a near-duplicate (the same site under two URLs), add a line to `SAME_AS` in the script.
